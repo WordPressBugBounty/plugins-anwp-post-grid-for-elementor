@@ -642,7 +642,7 @@ class AnWP_Post_Grid_Elements {
 	}
 
 	/**
-	 * All 18 Post Grid widgets, Premium first (Slanted Grid leads, Sliced Grid next), then free.
+	 * All 19 Post Grid widgets, Premium first (Checkerboard Grid leads, Slanted and Sliced Grid next), then free.
 	 * Feeds the Welcome page, the Elementor promo tiles and the "Premium Features" nerd box.
 	 *
 	 * Row: slug (Elementor widget name), title, desc, image (file in admin/img/welcome/),
@@ -656,13 +656,23 @@ class AnWP_Post_Grid_Elements {
 
 		$rows = [
 			[
+				'slug'       => 'anwp-pg-pro-checkerboard-grid',
+				'title'      => __( 'Checkerboard Grid', 'anwp-post-grid' ),
+				'desc'       => __( 'Image and text tiles that swap sides like a checkerboard, with big and small posts and 3 tile colors - zigzag on tablets, stacked on phones. Load more, pagination and the header filter.', 'anwp-post-grid' ),
+				'image'      => 'checkerboard-grid.webp',
+				'demo_url'   => self::DEMO_URL . 'widgets/checkerboard-grid/',
+				'pro'        => true,
+				'new'        => true,
+				'promo_icon' => 'anwp-pg-pro-promotion-icon anwp-pg-pro-checkerboard-grid__admin-icon',
+			],
+			[
 				'slug'       => 'anwp-pg-pro-slanted-grid',
 				'title'      => __( 'Slanted Grid', 'anwp-post-grid' ),
 				'desc'       => __( 'Posts as slanted image panels with captions below or over the image - responsive columns, load more, pagination and the header filter.', 'anwp-post-grid' ),
 				'image'      => 'slanted-grid.webp',
 				'demo_url'   => self::DEMO_URL . 'widgets/slanted-grid/',
 				'pro'        => true,
-				'new'        => true,
+				'new'        => false,
 				'promo_icon' => 'anwp-pg-pro-promotion-icon anwp-pg-pro-slanted-grid__admin-icon',
 			],
 			[
@@ -672,7 +682,7 @@ class AnWP_Post_Grid_Elements {
 				'image'      => 'sliced-grid.webp',
 				'demo_url'   => self::DEMO_URL . 'widgets/sliced-grid/',
 				'pro'        => true,
-				'new'        => true,
+				'new'        => false,
 				'promo_icon' => 'anwp-pg-pro-promotion-icon anwp-pg-pro-sliced-grid__admin-icon',
 			],
 			[

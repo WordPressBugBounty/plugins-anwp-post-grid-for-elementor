@@ -10,7 +10,7 @@
  * @package          AnWP_Post_Grid/Templates
  * @since            0.9.0
  *
- * @version          1.1.0
+ * @version          1.6.0
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -51,6 +51,7 @@ $spacing_between = ( ! empty( $data->spacing_between['size'] ) && $data->spacing
 	anwp_post_grid()->load_partial( $data, 'header' );
 	?>
 
+	<div class="anwp-pg-swiper-frame position-relative">
 	<!-- Slider main container -->
 	<div
 		class="anwp-pg-flex-slider anwp-pg-swiper-wrapper position-relative swiper anwp-pg-no-transform"
@@ -73,24 +74,25 @@ $spacing_between = ( ! empty( $data->spacing_between['size'] ) && $data->spacing
 			?>
 		</div>
 
-		<?php if ( count( $data->slider_posts ) ) : ?>
-			<?php if ( in_array( $data->navigation, [ 'dots', 'both' ], true ) ) : ?>
-				<div class="swiper-pagination"></div>
-			<?php endif; ?>
-			<?php if ( in_array( $data->navigation, [ 'arrows', 'both' ], true ) ) : ?>
-				<div class="elementor-swiper-button elementor-swiper-button-prev">
-					<svg class="anwp-pg-icon anwp-pg-icon--feather anwp-pg-icon--s28">
-						<use href="#icon-anwp-pg-chevron-left"></use>
-					</svg>
-					<span class="elementor-screen-only"><?php esc_html_e( 'Previous', 'anwp-post-grid' ); ?></span>
-				</div>
-				<div class="elementor-swiper-button elementor-swiper-button-next">
-					<svg class="anwp-pg-icon anwp-pg-icon--feather anwp-pg-icon--s28">
-						<use href="#icon-anwp-pg-chevron-right"></use>
-					</svg>
-					<span class="elementor-screen-only"><?php esc_html_e( 'Next', 'anwp-post-grid' ); ?></span>
-				</div>
-			<?php endif; ?>
+		<?php if ( count( $data->slider_posts ) && in_array( $data->navigation, [ 'dots', 'both' ], true ) ) : ?>
+			<div class="swiper-pagination"></div>
 		<?php endif; ?>
+	</div>
+
+	<?php // Arrows sit beside .swiper (overflow hidden), so Elementor's "Outside" position can move them into the side strips. ?>
+	<?php if ( count( $data->slider_posts ) && in_array( $data->navigation, [ 'arrows', 'both' ], true ) ) : ?>
+		<div class="elementor-swiper-button elementor-swiper-button-prev">
+			<svg class="anwp-pg-icon anwp-pg-icon--feather anwp-pg-icon--s28">
+				<use href="#icon-anwp-pg-chevron-left"></use>
+			</svg>
+			<span class="elementor-screen-only"><?php esc_html_e( 'Previous', 'anwp-post-grid' ); ?></span>
+		</div>
+		<div class="elementor-swiper-button elementor-swiper-button-next">
+			<svg class="anwp-pg-icon anwp-pg-icon--feather anwp-pg-icon--s28">
+				<use href="#icon-anwp-pg-chevron-right"></use>
+			</svg>
+			<span class="elementor-screen-only"><?php esc_html_e( 'Next', 'anwp-post-grid' ); ?></span>
+		</div>
+	<?php endif; ?>
 	</div>
 </div>

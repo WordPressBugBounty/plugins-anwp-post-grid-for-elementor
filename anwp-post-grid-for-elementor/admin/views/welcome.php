@@ -233,7 +233,7 @@ $render_releases = function ( $releases ) use ( $render_changes ) {
 						echo esc_html( sprintf( __( 'Get all %d Premium widgets', 'anwp-post-grid' ), count( $pro_rows ) ) );
 						?>
 					</strong>
-					<?php echo esc_html__( 'Slanted Grid, Sliced Grid, Hex Grid, Parallax Grid, News Ticker and more - plus the header category filter, advanced pagination and custom taxonomies.', 'anwp-post-grid' ); ?>
+					<?php echo esc_html__( 'Checkerboard Grid, Slanted Grid, Sliced Grid, Hex Grid, News Ticker and more - plus the header category filter, advanced pagination and custom taxonomies.', 'anwp-post-grid' ); ?>
 				</p>
 				<a class="button button-hero pg-welcome__btn-pro" href="<?php echo esc_url( $data['premium_url'] ); ?>" target="_blank" rel="noopener">
 					<?php echo esc_html__( 'Get Premium', 'anwp-post-grid' ); ?><?php echo $new_tab; // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>

@@ -298,9 +298,10 @@ window.anwpPostGridElementor = {};
 		}
 
 		if ( $scope.find( '.elementor-swiper-button-prev' ).length ) {
+			// Elements, not selectors: the arrows sit beside .swiper, where Swiper would resolve a selector page-wide.
 			swiperOptions.navigation = {
-				prevEl: '.elementor-swiper-button-prev',
-				nextEl: '.elementor-swiper-button-next'
+				prevEl: $scope.find( '.elementor-swiper-button-prev' )[0],
+				nextEl: $scope.find( '.elementor-swiper-button-next' )[0]
 			};
 		}
 
@@ -420,9 +421,10 @@ window.anwpPostGridElementor = {};
 		}
 
 		if ( $scope.find( '.elementor-swiper-button-prev' ).length ) {
+			// Elements, not selectors: the arrows sit beside .swiper, where Swiper would resolve a selector page-wide.
 			swiperOptions.navigation = {
-				prevEl: '.elementor-swiper-button-prev',
-				nextEl: '.elementor-swiper-button-next'
+				prevEl: $scope.find( '.elementor-swiper-button-prev' )[0],
+				nextEl: $scope.find( '.elementor-swiper-button-next' )[0]
 			};
 		}
 

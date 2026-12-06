@@ -10,7 +10,7 @@
  * @package          AnWP_Post_Grid/Templates
  * @since            0.6.4
  *
- * @version          0.7.0
+ * @version          1.6.0
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -28,7 +28,7 @@ $data = (object) wp_parse_args(
 	]
 );
 
-if ( 'yes' !== $data->show_pagination || ! absint( $data->total_posts ) || ! absint( $data->limit ) || $data->total_posts <= $data->limit || $data->show_load_more ) {
+if ( 'yes' !== $data->show_pagination || ! absint( $data->total_posts ) || (int) $data->limit < 1 || $data->total_posts <= $data->limit || $data->show_load_more ) {
 	return;
 }
 ?>

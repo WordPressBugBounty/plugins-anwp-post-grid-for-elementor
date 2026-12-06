@@ -47,7 +47,7 @@ final class AnWP_Post_Grid {
 	 * @var    string
 	 * @since  0.1.0
 	 */
-	const VERSION = '1.5.0';
+	const VERSION = '1.6.0';
 
 	/**
 	 * Version of the widget `selectors` output. Raise it only in a release that changes them:

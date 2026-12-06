@@ -179,7 +179,7 @@ class AnWP_Post_Grid_REST {
 	 */
 	public function selector_initial( WP_REST_Request $request ) {
 
-		$initial = wp_parse_id_list( $request->get_param( 'initial' ) );
+		$initial = array_filter( wp_parse_id_list( $request->get_param( 'initial' ) ) ); // wp_parse_id_list( 'abc' ) is [0], not [].
 
 		if ( empty( $initial ) ) {
 			return new WP_Error( 'anwp_pg_invalid_initial', esc_html__( 'No valid IDs provided.', 'anwp-post-grid' ), [ 'status' => 400 ] );
@@ -451,7 +451,7 @@ class AnWP_Post_Grid_REST {
 			'filter_by_post_format'  => sanitize_text_field( $raw_args['filter_by_post_format'] ),
 			'filter_by_author'       => wp_parse_id_list( $raw_args['filter_by_author'] ),
 			'published_in_last_days' => absint( $raw_args['published_in_last_days'] ),
-			'limit'                  => min( absint( $raw_args['limit'] ), 48 ), // SECURITY: hard cap render size (nested args object isn't strictly validated).
+			'limit'                  => -1 === (int) $raw_args['limit'] ? 48 : min( absint( $raw_args['limit'] ), 48 ), // SECURITY: hard cap render size (nested args object isn't strictly validated). -1 ("show all") maps to the cap, not to absint( -1 ) = 1; 0 / '' (a cleared field) stay 0 = posts_per_page, as on first render (PG-BUG-037).
 			'offset'                 => min( absint( $raw_args['offset'] ), 100000 ), // SECURITY: cap offset to bound deep-pagination query cost.
 			'category_limit'         => absint( $raw_args['category_limit'] ),
 			'grid_cols'              => absint( $raw_args['grid_cols'] ),

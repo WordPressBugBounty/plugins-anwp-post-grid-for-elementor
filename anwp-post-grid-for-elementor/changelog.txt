@@ -1,5 +1,12 @@
 == Changelog ==
 
+= 1.6.0 - 2026-12-06 =
+* important: if you use AnWP Post Grid Premium, update it to 1.3.0 at the same time
+* fixed: Simple Slider, Classic Slider and Flex Slider - "Arrows Position: Outside" now puts the arrows in the side strips next to the slides (they stayed on the photos)
+* fixed: a grid with Posts Limit -1 ("show all") no longer shows a broken pagination bar, and the Premium header filter shows all posts again instead of 1
+* improved: the Welcome page and the Elementor panel list the new Premium widget Checkerboard Grid
+* note: the plugin templates classic-slider.php, flex-slider.php, pagination.php and simple-slider.php changed - update your theme copies (yourtheme/anwp-post-grid/)
+
 = 1.5.0 - 2026-11-23 =
 * important: if you use AnWP Post Grid Premium, update it to 1.2.0 at the same time
 * added: Classic Blog - new "Alternate Image Side" option shows the image on the other side in every second post (phones keep the image on top)

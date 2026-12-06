@@ -5,7 +5,7 @@ Tags:              post grid, post slider, post carousel, posts grid, elementor
 Requires at least: 5.3
 Requires PHP:      7.4
 Tested up to:      7.1
-Stable tag:        1.5.0
+Stable tag:        1.6.0
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -39,12 +39,13 @@ https://www.youtube.com/watch?v=yOBSJGqJU7E
 * Works with most themes out of the box. RTL support.
 
 = AnWP Post Grid Premium =
-Premium is an add-on: install it next to this plugin and you get 10 more widgets and 5 more features, with all 8 free widgets still there. The Premium widgets work like the free ones - the same "Posts to Show", category, tag, author and related-posts options, the same Elementor breakpoints - and they show up in the panel when you search "anwp".
+Premium is an add-on: install it next to this plugin and you get 11 more widgets and 5 more features, with all 8 free widgets still there. The Premium widgets work like the free ones - the same "Posts to Show", category, tag, author and related-posts options, the same Elementor breakpoints - and they show up in the panel when you search "anwp".
 
-**10 more widgets**
+**11 more widgets**
 
-* **Slanted Grid** (NEW in Premium 1.2.0): posts as slanted image panels side by side, with the caption below or over the image - straight or slanted row ends, load more, pagination and the header filter.
-* **Sliced Grid** (NEW in Premium 1.2.0): dark, code-style post cards. On hover the image slides in as strips or tiles while the text scrambles - load more, pagination and the header filter.
+* **Checkerboard Grid** (NEW in Premium 1.3.0): each post is an image tile and a text tile, and they swap sides like a checkerboard - big and small posts, 3 tile colors, a zigzag on tablets and stacked tiles on phones. Load more, pagination and the header filter.
+* **Slanted Grid**: posts as slanted image panels side by side, with the caption below or over the image - straight or slanted row ends, load more, pagination and the header filter.
+* **Sliced Grid**: dark, code-style post cards. On hover the image slides in as strips or tiles while the text scrambles - load more, pagination and the header filter.
 * **Hex Grid**: posts as interlocking hexagon tiles - responsive columns, load more, pagination and the header filter.
 * **News Ticker**: a breaking-news headline bar - a continuous marquee, or one post at a time sliding sideways or up.
 * **Card Slider**: a card carousel with hover effects and autoplay.
@@ -56,9 +57,9 @@ Premium is an add-on: install it next to this plugin and you get 10 more widgets
 
 **5 more features**
 
-* **Header Category Filter**: category tabs above a grid - visitors switch categories without a page reload. Works on Simple Grid, Light Grid, Classic Grid, Classic Blog, Hex Grid, Slanted Grid, Sliced Grid and Simple Ratio Grid, and tabs that don't fit fold into a "more" menu.
-* **Advanced Pagination**: page numbers with previous / next buttons, ellipsis and your own labels, on the 4 free grids, Hex Grid, Slanted Grid and Sliced Grid.
-* **Custom Taxonomy**: filter any of the 18 widgets by terms from a custom taxonomy, not only categories and tags - and show those terms in place of the category label.
+* **Header Category Filter**: category tabs above a grid - visitors switch categories without a page reload. Works on Simple Grid, Light Grid, Classic Grid, Classic Blog, Checkerboard Grid, Hex Grid, Slanted Grid, Sliced Grid and Simple Ratio Grid, and tabs that don't fit fold into a "more" menu.
+* **Advanced Pagination**: page numbers with previous / next buttons, ellipsis and your own labels, on the 4 free grids, Simple Ratio Grid, Checkerboard Grid, Hex Grid, Slanted Grid and Sliced Grid.
+* **Custom Taxonomy**: filter any of the 19 widgets by terms from a custom taxonomy, not only categories and tags - and show those terms in place of the category label.
 * **Taxonomy Redirects**: send a category or tag archive to a page of your choice (301).
 * **Widget Blocks**: design a block with Elementor and show it in any sidebar or footer widget area.
 
@@ -88,7 +89,7 @@ Yes! The plugin works with most themes out of the box. If you have any CSS styli
 
 = Does it work with Elementor 4? =
 
-Yes. AnWP Post Grid is tested with Elementor 4.3 and needs Elementor 3.5.0 or newer. Its widgets are regular Elementor widgets: type "anwp" in the widget search box to find them.
+Yes. AnWP Post Grid is tested with Elementor 4.4 and needs Elementor 3.5.0 or newer. Its widgets are regular Elementor widgets: type "anwp" in the widget search box to find them.
 
 = Can I show custom post types? =
 
@@ -100,7 +101,7 @@ Yes. Copy a file from `wp-content/plugins/anwp-post-grid-for-elementor/templates
 
 = Do I need this plugin to use Premium? =
 
-Yes. Premium adds widgets and features to AnWP Post Grid, so both need to be installed and active. Update them together: Premium 1.1.0 needs AnWP Post Grid 1.4.0 or newer, and wp-admin shows a notice if one of them is too old for the other.
+Yes. Premium adds widgets and features to AnWP Post Grid, so both need to be installed and active. Update them together: Premium 1.3.0 needs AnWP Post Grid 1.6.0 or newer, and wp-admin shows a notice if one of them is too old for the other.
 
 = How do I remove the space around the grid? =
 
@@ -122,6 +123,13 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 8. Premium (separate plugin): Hex Grid - posts as interlocking hexagon tiles
 
 == Changelog ==
+
+= 1.6.0 - 2026-12-06 =
+* important: if you use AnWP Post Grid Premium, update it to 1.3.0 at the same time
+* fixed: Simple Slider, Classic Slider and Flex Slider - "Arrows Position: Outside" now puts the arrows in the side strips next to the slides (they stayed on the photos)
+* fixed: a grid with Posts Limit -1 ("show all") no longer shows a broken pagination bar, and the Premium header filter shows all posts again instead of 1
+* improved: the Welcome page and the Elementor panel list the new Premium widget Checkerboard Grid
+* note: the plugin templates classic-slider.php, flex-slider.php, pagination.php and simple-slider.php changed - update your theme copies (yourtheme/anwp-post-grid/)
 
 = 1.5.0 - 2026-11-23 =
 * important: if you use AnWP Post Grid Premium, update it to 1.2.0 at the same time
@@ -158,11 +166,5 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 * improved: readable (unminified) copy of the settings page script and its source code are now included
 * improved: the post ID selector in the Elementor editor uses the browser's native dialog (removed the Modaal library)
 * improved: new Welcome page (AnWP Post Grid > Welcome) - all 16 widgets with screenshots and demo links, a quick start and what's new. After a feature update (like 1.4 to 1.5), a one-time notice links to it
-
-= 1.3.4 - 2026-10-17 =
-* important: if you use AnWP Post Grid Premium, update it to 1.0.5 at the same time - older Premium versions lose "load more" and pagination in Premium widgets
-* improved: security and stability hardening
-* improved: code quality and performance
-* fixed: category background and text colors had no effect in Flex Slider
 
 Older versions: [full changelog](https://plugins.trac.wordpress.org/browser/anwp-post-grid-for-elementor/trunk/changelog.txt).
