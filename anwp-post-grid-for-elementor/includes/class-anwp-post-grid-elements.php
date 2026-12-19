@@ -1345,10 +1345,12 @@ class AnWP_Post_Grid_Elements {
 			$args['fields'] = 'ids';
 		}
 
-		$posts = get_posts( apply_filters( 'anwp-pg-el/public/get_grid_posts_args', $args, $options ) );
+		$args  = apply_filters( 'anwp-pg-el/public/get_grid_posts_args', $args, $options );
+		$posts = get_posts( $args );
 
 		if ( 'ids' === $output ) {
-			return $posts;
+			// The ids query runs with numberposts -1, and WP_Query drops "offset" without a limit, so skip the offset posts here (PG-BUG-038).
+			return empty( $args['offset'] ) ? $posts : array_slice( $posts, absint( $args['offset'] ) );
 		}
 
 		// SECURITY: the "Post Content" excerpt source trims raw post_content, which skips the password check

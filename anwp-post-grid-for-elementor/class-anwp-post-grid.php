@@ -47,7 +47,7 @@ final class AnWP_Post_Grid {
 	 * @var    string
 	 * @since  0.1.0
 	 */
-	const VERSION = '1.6.0';
+	const VERSION = '1.6.1';
 
 	/**
 	 * Version of the widget `selectors` output. Raise it only in a release that changes them:
@@ -128,6 +128,14 @@ final class AnWP_Post_Grid {
 	 * @var AnWP_Post_Grid_REST
 	 */
 	public $rest;
+
+	/**
+	 * Instance of AnWP_Post_Grid_Multilingual
+	 *
+	 * @since 1.6.1
+	 * @var AnWP_Post_Grid_Multilingual
+	 */
+	protected $multilingual;
 
 	/**
 	 * Creates or returns an instance of this class.
@@ -397,6 +405,13 @@ final class AnWP_Post_Grid {
 		// REST API
 		$this->rest = new AnWP_Post_Grid_REST( $this );
 
+		// AnWP Multilingual support.
+		$this->multilingual = new AnWP_Post_Grid_Multilingual();
+
+		if ( is_admin() ) {
+			new AnWP_Post_Grid_Multilingual_Mention();
+		}
+
 	} // END OF PLUGIN CLASSES FUNCTION
 
 	/**
@@ -468,6 +483,7 @@ final class AnWP_Post_Grid {
 				'loader'         => self::url( 'public/img/loader.svg' ),
 				'request_error'  => __( 'Couldn\'t load posts. Please try again.', 'anwp-post-grid' ),
 				'rest_url'       => esc_url_raw( rest_url() ), // Public routes are nonce-less: a cached page's nonce expires and would 403 anonymous visitors.
+				'lang'           => $this->multilingual->get_language(), // Sent back with the REST calls; '' without AnWP Multilingual.
 			]
 		);
 	}

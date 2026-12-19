@@ -1,5 +1,11 @@
 == Changelog ==
 
+= 1.6.1 - 2026-12-19 =
+* added: support for our free plugin AnWP Multilingual - on a translated page the widgets show posts in the visitor's language, "load more" and pagination included, and the categories, tags and posts you picked switch to their translations
+* added: widget titles, button labels and other widget texts can be translated with AnWP Multilingual
+* fixed: pagination with a "Posts Offset" showed extra page numbers that opened empty pages (Premium grids too)
+* improved: the Welcome and Settings pages mention AnWP Multilingual - one click hides it for good
+
 = 1.6.0 - 2026-12-06 =
 * important: if you use AnWP Post Grid Premium, update it to 1.3.0 at the same time
 * fixed: Simple Slider, Classic Slider and Flex Slider - "Arrows Position: Outside" now puts the arrows in the side strips next to the slides (they stayed on the photos)

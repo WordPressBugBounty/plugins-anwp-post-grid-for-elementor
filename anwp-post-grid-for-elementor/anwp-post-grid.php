@@ -3,7 +3,7 @@
  * Plugin Name: AnWP Post Grid and Post Carousel Slider for Elementor
  * Plugin URI:  https://anwp.pro/anwp-post-grid-for-elementor-premium/?utm_source=wporg&utm_medium=referral&utm_campaign=post-grid&utm_content=homepage
  * Description: 8 post grid and post carousel slider widgets for Elementor. Filter by category, tag or author, with load more and pagination.
- * Version:     1.6.0
+ * Version:     1.6.1
  * Author:      AnWP
  * Author URI:  https://anwp.pro
  * License:     GPLv2+

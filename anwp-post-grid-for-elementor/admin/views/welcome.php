@@ -203,6 +203,15 @@ $render_releases = function ( $releases ) use ( $render_changes ) {
 		</div>
 	</div>
 
+	<?php
+	/**
+	 * Welcome page, between Quick start and Widgets.
+	 *
+	 * @since 1.6.1
+	 */
+	do_action( 'anwp-pg-el/welcome/after_quick_start' );
+	?>
+
 	<div class="pg-welcome__card">
 		<div class="pg-welcome__section-head">
 			<h2><?php echo esc_html__( 'Widgets', 'anwp-post-grid' ); ?></h2>

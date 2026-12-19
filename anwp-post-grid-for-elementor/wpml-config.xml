@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The texts a user can type in our widgets, for AnWP Multilingual, WPML and Polylang. -->
+<wpml-config>
+	<elementor-widgets>
+		<widget name="anwp-pg-simple-grid">
+			<fields>
+				<field type="Simple Grid: Title" editor_type="LINE">grid_widget_title</field>
+				<field type="Simple Grid: &quot;Load more&quot; button" editor_type="LINE">load_more_label</field>
+			</fields>
+		</widget>
+		<widget name="anwp-pg-light-grid">
+			<fields>
+				<field type="Light Grid: Title" editor_type="LINE">grid_widget_title</field>
+				<field type="Light Grid: &quot;Load more&quot; button" editor_type="LINE">load_more_label</field>
+			</fields>
+		</widget>
+		<widget name="anwp-pg-classic-grid">
+			<fields>
+				<field type="Classic Grid: Title" editor_type="LINE">grid_widget_title</field>
+				<field type="Classic Grid: &quot;Read more&quot; button" editor_type="LINE">read_more_label</field>
+				<field type="Classic Grid: &quot;Load more&quot; button" editor_type="LINE">load_more_label</field>
+			</fields>
+		</widget>
+		<widget name="anwp-pg-classic-blog">
+			<fields>
+				<field type="Classic Blog: Title" editor_type="LINE">grid_widget_title</field>
+				<field type="Classic Blog: &quot;Read more&quot; button" editor_type="LINE">read_more_label</field>
+				<field type="Classic Blog: &quot;Load more&quot; button" editor_type="LINE">load_more_label</field>
+			</fields>
+		</widget>
+		<widget name="anwp-pg-simple-slider">
+			<fields>
+				<field type="Simple Slider: Title" editor_type="LINE">grid_widget_title</field>
+			</fields>
+		</widget>
+		<widget name="anwp-pg-classic-slider">
+			<fields>
+				<field type="Classic Slider: Title" editor_type="LINE">grid_widget_title</field>
+				<field type="Classic Slider: &quot;Read more&quot; button" editor_type="LINE">read_more_label</field>
+			</fields>
+		</widget>
+		<widget name="anwp-pg-flex-slider">
+			<fields>
+				<field type="Flex Slider: Title" editor_type="LINE">grid_widget_title</field>
+			</fields>
+		</widget>
+	</elementor-widgets>
+</wpml-config>

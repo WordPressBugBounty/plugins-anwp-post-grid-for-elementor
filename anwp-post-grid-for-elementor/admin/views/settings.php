@@ -182,6 +182,15 @@ if ( current_theme_supports( 'post-formats' ) ) {
 		<?php echo esc_html__( 'Global options for the Post Grid widgets - category colors, default featured image, custom post types, and post icons.', 'anwp-post-grid' ); ?>
 	</p>
 
+	<?php
+	/**
+	 * Settings page, above the form.
+	 *
+	 * @since 1.6.1
+	 */
+	do_action( 'anwp-pg-el/settings/before_config' );
+	?>
+
 	<div class="postbox anwp-container" style="max-width:980px;margin:0;padding:8px 24px 24px;">
 		<div id="<?php echo esc_attr( $app_id ); ?>"></div>
 	</div>

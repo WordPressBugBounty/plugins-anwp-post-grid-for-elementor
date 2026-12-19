@@ -204,7 +204,8 @@ window.anwpPostGridElementor = {};
 				data: JSON.stringify( {
 					args: $this.data( 'anwp-load-more' ),
 					loaded: $this.data( 'anwp-loaded-qty' ),
-					qty: $this.data( 'anwp-posts-per-load' )
+					qty: $this.data( 'anwp-posts-per-load' ),
+					lang: l10n.lang || undefined // Page language (AnWP Multilingual). JSON.stringify() drops undefined.
 				} )
 			} ).done( function( response ) {
 				if ( response ) {
@@ -515,7 +516,8 @@ window.anwpPostGridElementor = {};
 					contentType: 'application/json',
 					data: JSON.stringify( {
 						args: $wrapper.data( 'anwp-pagination' ),
-						page: options.current_page
+						page: options.current_page,
+						lang: l10n.lang || undefined
 					} )
 				} ).done( function( response ) {
 					if ( response && response.html ) {

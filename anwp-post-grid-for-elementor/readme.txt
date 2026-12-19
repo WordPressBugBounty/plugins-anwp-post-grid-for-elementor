@@ -4,8 +4,8 @@ Donate link:       https://anwp.pro
 Tags:              post grid, post slider, post carousel, posts grid, elementor
 Requires at least: 5.3
 Requires PHP:      7.4
-Tested up to:      7.1
-Stable tag:        1.6.0
+Tested up to:      7.2
+Stable tag:        1.6.1
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,14 @@ License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 == Description ==
 AnWP Post Grid adds 8 post grid and post carousel slider widgets to Elementor. Pick the posts, pick a layout and style the cards, all in the Elementor panel. Columns, slides and card height follow your Elementor breakpoints, so the live page looks like the editor preview on every device.
 
+See every widget live: [widget demos](https://grid.anwp.pro/widgets/).
+
 https://www.youtube.com/watch?v=yOBSJGqJU7E
+
+= Good to know before you start =
+* It's an Elementor add-on: the free Elementor plugin is all you need, Elementor Pro isn't required. There are no Gutenberg blocks or shortcodes.
+* The 8 widgets below are free, with no limit on posts, pages or sites. "Load more" and pagination are free too.
+* Category filter tabs, the News Ticker and 10 more widgets are in Premium, a separate paid add-on.
 
 = Free widgets =
 * **Simple Grid**: image cards in a responsive grid - card styles, hover effects, load more and pagination.
@@ -83,6 +90,22 @@ Every plan covers 3 sites and comes with a 7-day free trial and a 14-day refund 
 
 == Frequently Asked Questions ==
 
+= What's free and what's in Premium? =
+
+Free: 8 widgets (4 grids, 3 sliders and Hero Block), all the post filters and sorting, "load more", pagination, custom post types and category colors. Premium adds 11 more widgets, category tabs that filter a grid without a page reload, page numbers with previous / next buttons, custom taxonomy filters, taxonomy redirects and widget blocks.
+
+= Do I need Elementor Pro? =
+
+No. The free version of Elementor is enough, for this plugin and for Premium.
+
+= Can I use it without Elementor, in the block editor? =
+
+No. All the widgets are Elementor widgets, so you need Elementor installed and active. There are no Gutenberg blocks and no shortcodes.
+
+= Can I show related posts? =
+
+Yes. Choose "Related" in the widget's "Source" option, and the widget shows posts related to the one the visitor is reading.
+
 = Will "AnWP Post Grid for Elementor" plugin work with my theme? =
 
 Yes! The plugin works with most themes out of the box. If you have any CSS styling issues feel free to ask for help.
@@ -94,6 +117,10 @@ Yes. AnWP Post Grid is tested with Elementor 4.4 and needs Elementor 3.5.0 or ne
 = Can I show custom post types? =
 
 Yes, any public post type. Go to AnWP Post Grid > Settings > Custom Post Type (CPT), click "Add CPT", then pick the post type and the meta field that holds its image (an image ID or URL - most post types use `_thumbnail_id`, the featured image). The post type then shows up in each widget's "Source" option.
+
+= Can I use it on a multilingual site? =
+
+Yes. With our free plugin [AnWP Multilingual](https://wordpress.org/plugins/anwp-multilingual-translation/) the widgets show posts in the visitor's language, load more and pagination included. The categories, tags and posts you picked in a widget switch to their translations, and the widget's own texts (title, button labels) are translated with the page.
 
 = Can I change the widget HTML? =
 
@@ -114,15 +141,24 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 == Screenshots ==
 
 1. Simple Grid - image cards in a responsive grid, with load more and pagination
-2. Classic Grid - image, title, meta and excerpt on every card
-3. Hero Block - one large featured post with smaller ones beside it
-4. Classic Blog - a blog list with the image beside the excerpt
-5. Flex Slider - a drag-through carousel with autoplay, arrows and dots (one of 3 free sliders)
-6. Type "anwp" in the Elementor panel to find the 8 free widgets - tiles marked PRO need the separate Premium plugin
-7. Query options - filter by category, tag, author or post format, exclude posts, set an offset or show only recent posts
-8. Premium (separate plugin): Hex Grid - posts as interlocking hexagon tiles
+2. Simple Slider - a post carousel with autoplay, arrows and dots (one of 3 free sliders)
+3. Classic Grid - image, title, meta and excerpt on every card
+4. Hero Block - one large featured post with smaller ones beside it
+5. Classic Blog - a blog list with the image beside the excerpt
+6. Query options - filter by category, tag, author or post format, exclude posts, set an offset or show only recent posts
+7. PRO (separate Premium plugin): Checkerboard Grid - image and text tiles that swap sides
+8. PRO (separate Premium plugin): Header Category Filter - category tabs that filter a grid without a page reload
+9. PRO (separate Premium plugin): Slanted Grid - posts as slanted image panels
+10. PRO (separate Premium plugin): Hero Slider - a full-width slider with post navigation
+11. PRO (separate Premium plugin): Hex Grid - posts as interlocking hexagon tiles
 
 == Changelog ==
+
+= 1.6.1 - 2026-12-19 =
+* added: support for our free plugin AnWP Multilingual - on a translated page the widgets show posts in the visitor's language, "load more" and pagination included, and the categories, tags and posts you picked switch to their translations
+* added: widget titles, button labels and other widget texts can be translated with AnWP Multilingual
+* fixed: pagination with a "Posts Offset" showed extra page numbers that opened empty pages (Premium grids too)
+* improved: the Welcome and Settings pages mention AnWP Multilingual - one click hides it for good
 
 = 1.6.0 - 2026-12-06 =
 * important: if you use AnWP Post Grid Premium, update it to 1.3.0 at the same time
@@ -149,22 +185,5 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 * improved: the Welcome page and the Elementor panel list the new Premium widgets Slanted Grid and Sliced Grid
 * note: clear your page cache after the update - on a page cached before it, a widget with the "Post Content" excerpt shows the regular excerpt in posts added by "load more" and pagination
 * note: the plugin templates hero-block.php, pagination.php and teaser/ (classic.php, teaser--a.php to teaser--f.php) changed - update your theme copies (yourtheme/anwp-post-grid/)
-
-= 1.4.0 - 2026-10-29 =
-* important: if you use AnWP Post Grid Premium, update it to 1.1.0 at the same time
-* important: requires PHP 7.4 or higher (was 5.6) and Elementor 3.5.0 or higher (was 3.1.0) - WordPress keeps sites on older PHP on 1.3.4
-* changed: grid columns, slides and card height now follow your Elementor breakpoints (Site Settings > Layout > Breakpoints), including custom widths - columns and slides also take their own values on extra devices like Laptop or Tablet Extra
-* changed: with the default breakpoints, screens 576-767px wide now use the Mobile value (was Tablet), and 769-1024px sliders and 992-1024px grids use Tablet (was Desktop) - the page now matches the editor preview
-* changed: with Elementor's Optimized Markup on, widgets no longer print the inner "elementor-widget-container" box (same as Elementor's own widgets) - custom CSS that targets it needs updating
-* fixed: card height now applies exactly as typed - values off the 10px step (like 255) or under 150 were ignored before (Classic Grid and Classic Slider keep their 150px minimum)
-* fixed: in the Elementor editor, an untouched grid or slider showed its Desktop columns on Tablet and Mobile
-* note: theme copies of the plugin templates (yourtheme/anwp-post-grid/) keep working and follow the new breakpoints, even if they hardcode column classes
-* changed: "Published in Last days" now filters posts in every "Posts to Show" order except Custom (before, it only worked with Oldest, Most commented and Most viewed)
-* fixed: Classic Grid showed the video/gallery icon and the custom post icon on top of each other - the custom post icon now wins
-* fixed: Light Grid "Post Card Background Color on Hover" had no effect with Style F
-* fixed: Simple, Light and Classic Grid and Classic Blog with "load more" crashed on PHP 8 when the "Posts Offset" field was left empty
-* improved: readable (unminified) copy of the settings page script and its source code are now included
-* improved: the post ID selector in the Elementor editor uses the browser's native dialog (removed the Modaal library)
-* improved: new Welcome page (AnWP Post Grid > Welcome) - all 16 widgets with screenshots and demo links, a quick start and what's new. After a feature update (like 1.4 to 1.5), a one-time notice links to it
 
 Older versions: [full changelog](https://plugins.trac.wordpress.org/browser/anwp-post-grid-for-elementor/trunk/changelog.txt).
