@@ -465,12 +465,13 @@ window.anwpPostGridElementor = {};
 				show_last_ellipsis: 'yes' === $wrapper.data( 'anwp-show_last_ellipsis' ),
 				auto_hide_previous: 'yes' === $wrapper.data( 'anwp-auto_hide_previous' ),
 				auto_hide_next: 'yes' === $wrapper.data( 'anwp-auto_hide_next' ),
-				total_pages: $wrapper.data( 'anwp-total' ),
+				// SECURITY: both end up in HTML and the attributes can be forged in post content, so numbers only.
+				total_pages: parseInt( $wrapper.data( 'anwp-total' ), 10 ) || 0,
 				// SECURITY: the labels are plain text. The browser entity-decodes the attribute, so escape before the HTML concat in renderPagination().
 				text_previous: $wrapper.data( 'anwp-text_previous' ) ? $( '<span>' ).text( $wrapper.data( 'anwp-text_previous' ) ).html() : '<span aria-hidden="true">&laquo;</span>',
 				text_next: $wrapper.data( 'anwp-text_next' ) ? $( '<span>' ).text( $wrapper.data( 'anwp-text_next' ) ).html() : '<span aria-hidden="true">&raquo;</span>',
 				current_page: 1,
-				page_range: $wrapper.data( 'anwp-page_range' ),
+				page_range: parseInt( $wrapper.data( 'anwp-page_range' ), 10 ) || 0,
 				range_start: 1,
 				range_end: 3,
 				show_page_numbers: 'yes' === $wrapper.data( 'anwp-show_page_numbers' )

@@ -5,7 +5,7 @@ Tags:              post grid, post slider, post carousel, posts grid, elementor
 Requires at least: 5.3
 Requires PHP:      7.4
 Tested up to:      7.2
-Stable tag:        1.6.1
+Stable tag:        1.6.2
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -154,6 +154,10 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 
 == Changelog ==
 
+= 1.6.2 - 2026-12-23 =
+* important: if you use AnWP Post Grid Premium, update it to 1.3.2 too - it has the same fix
+* security: pagination - thanks to kta1kri (https://github.com/kta1kri) for the report
+
 = 1.6.1 - 2026-12-19 =
 * added: support for our free plugin AnWP Multilingual - on a translated page the widgets show posts in the visitor's language, "load more" and pagination included, and the categories, tags and posts you picked switch to their translations
 * added: widget titles, button labels and other widget texts can be translated with AnWP Multilingual
@@ -166,24 +170,5 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 * fixed: a grid with Posts Limit -1 ("show all") no longer shows a broken pagination bar, and the Premium header filter shows all posts again instead of 1
 * improved: the Welcome page and the Elementor panel list the new Premium widget Checkerboard Grid
 * note: the plugin templates classic-slider.php, flex-slider.php, pagination.php and simple-slider.php changed - update your theme copies (yourtheme/anwp-post-grid/)
-
-= 1.5.0 - 2026-11-23 =
-* important: if you use AnWP Post Grid Premium, update it to 1.2.0 at the same time
-* added: Classic Blog - new "Alternate Image Side" option shows the image on the other side in every second post (phones keep the image on top)
-* added: Simple Grid, Light Grid, Classic Grid and Classic Blog - new "Dim Other Cards on Hover" option (Grayscale, Opacity or Blur) fades the other cards while a visitor hovers a card or reaches it with the keyboard
-* added: the same 4 grids - new "Card Entrance Animation" option (Fade Up, Fade or Scale) animates cards as they scroll into view, and every batch from "load more" or pagination; visitors who turn off motion see no animation
-* security: the "Post Content" excerpt no longer shows the text of password-protected posts - thanks to Respect for the report
-* security: a visitor can no longer change the excerpt source, label taxonomy or related post of the load more and pagination requests
-* security: post titles, tag names and author names go into the editor's ID selector as plain text
-* fixed: Classic Blog - hovering a post image darkened its whole column, so a gray band showed beside a narrow image
-* fixed: Hero Block with fewer than 5 posts (custom post IDs or related posts) showed PHP warnings and empty cards
-* fixed: YouTube video thumbnails loaded over http
-* improved: "load more" and pagination show a message when a request fails, and the click can be repeated
-* improved: accessibility - post card links have a name for screen readers, the title link is no longer hidden from them, and links that open in a new tab have rel="noopener"
-* improved: performance - one database query less on every page load, and the settings page caches its custom field list
-* improved: the pagination loading spinner ships with the plugin (it was borrowed from the WordPress editor)
-* improved: the Welcome page and the Elementor panel list the new Premium widgets Slanted Grid and Sliced Grid
-* note: clear your page cache after the update - on a page cached before it, a widget with the "Post Content" excerpt shows the regular excerpt in posts added by "load more" and pagination
-* note: the plugin templates hero-block.php, pagination.php and teaser/ (classic.php, teaser--a.php to teaser--f.php) changed - update your theme copies (yourtheme/anwp-post-grid/)
 
 Older versions: [full changelog](https://plugins.trac.wordpress.org/browser/anwp-post-grid-for-elementor/trunk/changelog.txt).
