@@ -5,7 +5,7 @@ Tags:              post grid, post slider, post carousel, posts grid, elementor
 Requires at least: 5.3
 Requires PHP:      7.4
 Tested up to:      7.2
-Stable tag:        1.6.2
+Stable tag:        1.7.0
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -43,6 +43,7 @@ https://www.youtube.com/watch?v=yOBSJGqJU7E
 * Post icons: show an icon on posts of a category, tag or post format.
 * Columns, slides and card height per device, following your Elementor breakpoints (custom widths too). Columns and slides also take their own values on extra devices like Laptop or Tablet Extra.
 * Template system: override any layout from your theme.
+* AI agent tools: Angie, Claude Code and other AI agents can add the widgets to your Elementor pages and set them up. Changes to a published page stay a draft until you publish them (WordPress 6.9 or newer).
 * Works with most themes out of the box. RTL support.
 
 = AnWP Post Grid Premium =
@@ -114,6 +115,14 @@ Yes! The plugin works with most themes out of the box. If you have any CSS styli
 
 Yes. AnWP Post Grid is tested with Elementor 4.4 and needs Elementor 3.5.0 or newer. Its widgets are regular Elementor widgets: type "anwp" in the widget search box to find them.
 
+= Does it work with AI agents like Angie or Claude? =
+
+Yes. An AI agent can add a post grid or slider to an Elementor page and change its settings. Ask for something like "add a 3-column grid of the Recipes category under the heading". On a published page the change stays a draft, and you review and publish it in Elementor. With Premium active, agents can use its widgets too.
+
+You need WordPress 6.9 or newer. Angie finds the tools by itself. Claude Code and other MCP clients connect to the MCP server that comes with Elementor 4.4, at `/wp-json/mcp/mcp-adapter-default-server`, with a WordPress application password.
+
+The plugin itself sends nothing to an AI service. The tools work only for logged-in users who can edit the page, and you can switch them off in AnWP Post Grid > Settings > AI Agent Tools.
+
 = Can I show custom post types? =
 
 Yes, any public post type. Go to AnWP Post Grid > Settings > Custom Post Type (CPT), click "Add CPT", then pick the post type and the meta field that holds its image (an image ID or URL - most post types use `_thumbnail_id`, the featured image). The post type then shows up in each widget's "Source" option.
@@ -154,6 +163,12 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 
 == Changelog ==
 
+= 1.7.0 - 2026-12-30 =
+* added: AI agents like Angie and Claude Code can add Post Grid widgets to your Elementor pages and change their settings. Changes to a published page stay a draft until you publish them. Needs WordPress 6.9 or newer
+* added: new "AI Agent Tools" option in the plugin settings switches these tools off (they are on by default)
+* fixed: a click on a locked Premium widget in the Elementor panel opened an offer for Elementor Pro. It now shows what the widget does, with a link to its live demo
+* improved: the plugin's public stylesheet (about 100 KB) no longer loads on every wp-admin screen
+
 = 1.6.2 - 2026-12-23 =
 * important: if you use AnWP Post Grid Premium, update it to 1.3.2 too - it has the same fix
 * security: pagination - thanks to kta1kri (https://github.com/kta1kri) for the report
@@ -163,12 +178,5 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 * added: widget titles, button labels and other widget texts can be translated with AnWP Multilingual
 * fixed: pagination with a "Posts Offset" showed extra page numbers that opened empty pages (Premium grids too)
 * improved: the Welcome and Settings pages mention AnWP Multilingual - one click hides it for good
-
-= 1.6.0 - 2026-12-06 =
-* important: if you use AnWP Post Grid Premium, update it to 1.3.0 at the same time
-* fixed: Simple Slider, Classic Slider and Flex Slider - "Arrows Position: Outside" now puts the arrows in the side strips next to the slides (they stayed on the photos)
-* fixed: a grid with Posts Limit -1 ("show all") no longer shows a broken pagination bar, and the Premium header filter shows all posts again instead of 1
-* improved: the Welcome page and the Elementor panel list the new Premium widget Checkerboard Grid
-* note: the plugin templates classic-slider.php, flex-slider.php, pagination.php and simple-slider.php changed - update your theme copies (yourtheme/anwp-post-grid/)
 
 Older versions: [full changelog](https://plugins.trac.wordpress.org/browser/anwp-post-grid-for-elementor/trunk/changelog.txt).

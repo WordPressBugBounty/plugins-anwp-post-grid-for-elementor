@@ -341,6 +341,7 @@ class AnWP_Post_Grid_Settings {
 			[
 				'show_category_color'    => true,
 				'link_open_new_tab'      => false,
+				'ai_agent_tools'         => true,
 				'default_featured_image' => '',
 				'image_rendering'        => '',
 				'category_ordering'      => '',
@@ -353,6 +354,7 @@ class AnWP_Post_Grid_Settings {
 
 		$sanitized_options['show_category_color']    = AnWP_Post_Grid::string_to_bool( $options['show_category_color'] ) ? 'yes' : 'no';
 		$sanitized_options['link_open_new_tab']      = AnWP_Post_Grid::string_to_bool( $options['link_open_new_tab'] ) ? 'yes' : 'no';
+		$sanitized_options['ai_agent_tools']         = AnWP_Post_Grid::string_to_bool( $options['ai_agent_tools'] ) ? 'yes' : 'no';
 		$sanitized_options['default_featured_image'] = absint( $options['default_featured_image'] ) ?: '';
 		$sanitized_options['category_ordering']      = sanitize_text_field( $options['category_ordering'] );
 		$sanitized_options['image_rendering']        = sanitize_text_field( $options['image_rendering'] );

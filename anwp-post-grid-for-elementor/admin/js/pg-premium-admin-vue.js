@@ -3,7 +3,7 @@
 	typeof define === "function" && define.amd ? define([], factory) : factory();
 })(function() {
 	var __vite_style__ = document.createElement("style");
-	__vite_style__.textContent = "\n.anwp-pg-modal[data-v-f1e38d6c] {\n		padding: 0;\n		border: none;\n		border-radius: 4px;\n		max-width: min( 500px, calc( 100vw - 40px ) );\n		width: 100%;\n		box-shadow: 0 5px 30px rgba( 0, 0, 0, 0.3 );\n		background: #fff;\n}\n.anwp-pg-modal[data-v-f1e38d6c]::backdrop {\n		background: rgba( 0, 0, 0, 0.55 );\n}\n.anwp-pg-modal__header[data-v-f1e38d6c] {\n		border-bottom: 1px solid #eee;\n		color: #23282d;\n		font-size: 14px;\n		line-height: 1.2;\n		padding: 15px;\n}\n.anwp-pg-modal__content[data-v-f1e38d6c] {\n		padding: 10px 15px;\n		max-height: calc( 100vh - 180px );\n		overflow-y: auto;\n}\n.anwp-pg-modal__footer[data-v-f1e38d6c] {\n		display: flex;\n		align-items: center;\n		justify-content: flex-end;\n		gap: 8px;\n		border-top: 1px solid #e4e6e8;\n		padding: 12px 15px;\n		background: #f6f7f7;\n}\n\n.anwp-pg-toggle[data-v-3e93f809] {\n		position: relative;\n		display: inline-block;\n		width: var( --anwp-pg-toggle-width );\n		height: var( --anwp-pg-toggle-height );\n		cursor: pointer;\n		user-select: none;\n}\n.anwp-pg-toggle__input[data-v-3e93f809] {\n		position: absolute;\n		width: 0;\n		height: 0;\n		margin: 0;\n		opacity: 0;\n}\n.anwp-pg-toggle__track[data-v-3e93f809] {\n		position: absolute;\n		inset: 0;\n		border-radius: calc( var( --anwp-pg-toggle-height ) / 2 );\n		background-color: #bfcbd9;\n		transition: background-color 0.2s ease;\n}\n.anwp-pg-toggle__input:checked ~ .anwp-pg-toggle__track[data-v-3e93f809] {\n		background-color: var( --anwp-pg-toggle-color );\n}\n.anwp-pg-toggle__input:focus-visible ~ .anwp-pg-toggle__track[data-v-3e93f809] {\n		box-shadow: 0 0 0 2px rgba( 130, 199, 235, 0.7 );\n}\n.anwp-pg-toggle__thumb[data-v-3e93f809] {\n		position: absolute;\n		top: 2px;\n		left: 2px;\n		width: calc( var( --anwp-pg-toggle-height ) - 4px );\n		height: calc( var( --anwp-pg-toggle-height ) - 4px );\n		border-radius: 50%;\n		background-color: #fff;\n		box-shadow: 0 1px 3px rgba( 0, 0, 0, 0.4 );\n		transition: transform 0.2s ease;\n}\n.anwp-pg-toggle__input:checked ~ .anwp-pg-toggle__track .anwp-pg-toggle__thumb[data-v-3e93f809] {\n		transform: translateX( calc( var( --anwp-pg-toggle-width ) - var( --anwp-pg-toggle-height ) ) );\n}\n.anwp-pg-toggle__label[data-v-3e93f809] {\n		position: absolute;\n		top: 0;\n		line-height: var( --anwp-pg-toggle-height );\n		font-size: var( --anwp-pg-toggle-font-size );\n		color: #fff;\n		white-space: nowrap;\n		opacity: 0;\n		transition: opacity 0.2s ease;\n}\n.anwp-pg-toggle__label--on[data-v-3e93f809] {\n		left: 0;\n		padding-left: 10px;\n}\n.anwp-pg-toggle__label--off[data-v-3e93f809] {\n		right: 0;\n		padding-right: 10px;\n}\n.anwp-pg-toggle__input:checked ~ .anwp-pg-toggle__track .anwp-pg-toggle__label--on[data-v-3e93f809] {\n		opacity: 1;\n}\n.anwp-pg-toggle__input:not( :checked ) ~ .anwp-pg-toggle__track .anwp-pg-toggle__label--off[data-v-3e93f809] {\n		opacity: 1;\n}\n\n.anwp-pg-toast-host[data-v-a9e37466] {\n		position: fixed;\n		top: 40px;\n		right: 16px;\n		z-index: 100100;\n		display: flex;\n		flex-direction: column;\n		gap: 8px;\n		max-width: 360px;\n		pointer-events: none;\n}\n.anwp-pg-toast[data-v-a9e37466] {\n		pointer-events: auto;\n		padding: 12px 16px;\n		border-radius: 4px;\n		color: #fff;\n		font-size: 14px;\n		line-height: 1.4;\n		box-shadow: 0 2px 8px rgba( 0, 0, 0, 0.25 );\n		cursor: pointer;\n		word-break: break-word;\n}\n.anwp-pg-toast--success[data-v-a9e37466] {\n		background-color: #51a351;\n}\n.anwp-pg-toast--warning[data-v-a9e37466] {\n		background-color: #f89406;\n}\n.anwp-pg-toast--error[data-v-a9e37466] {\n		background-color: #bd362f;\n}\n\n	/* Enter / leave transitions */\n.anwp-pg-toast-enter-active[data-v-a9e37466],\n	.anwp-pg-toast-leave-active[data-v-a9e37466] {\n		transition: opacity 0.25s ease, transform 0.25s ease;\n}\n.anwp-pg-toast-enter-from[data-v-a9e37466],\n	.anwp-pg-toast-leave-to[data-v-a9e37466] {\n		opacity: 0;\n		transform: translateX( 20px );\n}\n\n.pg-settings[data-v-b6f33dab] {\n		max-width: 920px;\n		color: #1d2327;\n		font-size: 14px;\n}\n\n	/* ---- Field rows: split-column (label left, control right) ---- */\n.pg-field[data-v-b6f33dab] {\n		display: grid;\n		grid-template-columns: minmax(0, 300px) minmax(0, 1fr);\n		gap: 8px 40px;\n		padding: 24px 0;\n		border-top: 1px solid #e4e6e8;\n		align-items: start;\n}\n.pg-field[data-v-b6f33dab]:first-child {\n		border-top: 0;\n		padding-top: 8px;\n}\n.pg-field__label[data-v-b6f33dab] {\n		display: block;\n		font-size: 14px;\n		font-weight: 600;\n		line-height: 1.4;\n		color: #1d2327;\n}\n.pg-field__desc[data-v-b6f33dab] {\n		margin: 6px 0 0;\n		font-size: 13px;\n		line-height: 1.5;\n		color: #646970;\n}\n.pg-field__desc[data-v-b6f33dab] a {\n		color: #2271b1;\n}\n.pg-field__control[data-v-b6f33dab] {\n		min-width: 0;\n}\n\n	/* ---- Selects ---- */\n.pg-select[data-v-b6f33dab] {\n		min-width: 260px;\n		max-width: 100%;\n		height: 34px;\n		padding: 0 24px 0 10px;\n}\n.pg-select--full[data-v-b6f33dab] {\n		width: 100%;\n		min-width: 0;\n}\n\n	/* ---- Default featured image ---- */\n.pg-image[data-v-b6f33dab] {\n		display: flex;\n		align-items: flex-start;\n		gap: 16px;\n}\n.pg-image__preview[data-v-b6f33dab] {\n		display: flex;\n		flex-direction: column;\n		align-items: center;\n		gap: 4px;\n}\n.pg-image__preview img[data-v-b6f33dab] {\n		width: 110px;\n		height: 80px;\n		object-fit: contain;\n		padding: 4px;\n		border: 1px solid #dcdcde;\n		border-radius: 4px;\n		background: #fff;\n}\n.pg-image__remove[data-v-b6f33dab] {\n		font-size: 12px;\n		color: #b32d2e;\n		text-decoration: none;\n}\n.pg-image__remove[data-v-b6f33dab]:hover {\n		text-decoration: underline;\n}\n\n	/* ---- Lists (CPT + Post Icons) ---- */\n.pg-list[data-v-b6f33dab] {\n		margin: 0 0 12px;\n		padding: 0;\n		list-style: none;\n		border: 1px solid #e0e0e2;\n		border-radius: 6px;\n		overflow: hidden;\n}\n.pg-list__item[data-v-b6f33dab] {\n		display: flex;\n		align-items: center;\n		gap: 12px;\n		padding: 10px 12px;\n		background: #fff;\n		border-top: 1px solid #f0f0f1;\n}\n.pg-list__item[data-v-b6f33dab]:first-child {\n		border-top: 0;\n}\n.pg-list__item[data-v-b6f33dab]:nth-child(even) {\n		background: #fbfbfc;\n}\n.pg-list__icon[data-v-b6f33dab] {\n		flex-shrink: 0;\n		width: 32px;\n		height: 32px;\n		display: flex;\n		align-items: center;\n		justify-content: center;\n		border-radius: 4px;\n		/* Octicons are white SVGs — dark chip so they stay visible. */\n		background: #6c757d;\n}\n.pg-list__icon img[data-v-b6f33dab] {\n		width: 22px;\n		height: 22px;\n		object-fit: contain;\n}\n.pg-list__title[data-v-b6f33dab] {\n		font-weight: 600;\n		color: #1d2327;\n}\n.pg-list__title--cap[data-v-b6f33dab] {\n		text-transform: capitalize;\n}\n.pg-list__muted[data-v-b6f33dab] {\n		font-weight: 400;\n		color: #787c82;\n}\n.pg-list__meta[data-v-b6f33dab] {\n		color: #646970;\n		font-size: 13px;\n}\n.pg-list__meta--cap[data-v-b6f33dab] {\n		text-transform: capitalize;\n}\n.pg-list__actions[data-v-b6f33dab] {\n		margin-left: auto;\n		display: flex;\n		gap: 6px;\n		flex-shrink: 0;\n}\n.pg-empty[data-v-b6f33dab] {\n		margin: 0 0 12px;\n		color: #787c82;\n		font-style: italic;\n}\n\n	/* ---- Icon buttons ---- */\n.pg-icon-btn[data-v-b6f33dab] {\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 32px;\n		height: 32px;\n		padding: 0;\n		background: #fff;\n		border: 1px solid #c3c4c7;\n		border-radius: 4px;\n		color: #50575e;\n		cursor: pointer;\n		transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;\n}\n.pg-icon-btn[data-v-b6f33dab]:hover {\n		border-color: #2271b1;\n		color: #2271b1;\n}\n.pg-icon-btn--danger[data-v-b6f33dab]:hover {\n		border-color: #b32d2e;\n		color: #b32d2e;\n		background: #fcf0f1;\n}\n.pg-ico[data-v-b6f33dab] {\n		width: 16px;\n		height: 16px;\n		fill: currentColor;\n}\n\n	/* ---- Add button ---- */\n.pg-add-btn[data-v-b6f33dab] {\n		display: inline-flex;\n		align-items: center;\n		gap: 4px;\n}\n.pg-add-btn__plus[data-v-b6f33dab] {\n		font-size: 16px;\n		line-height: 1;\n		font-weight: 600;\n}\n\n	/* ---- Save action bar ---- */\n.pg-actions[data-v-b6f33dab] {\n		display: flex;\n		align-items: center;\n		margin-top: 8px;\n		padding-top: 24px;\n		border-top: 1px solid #e4e6e8;\n}\n.pg-spinner[data-v-b6f33dab] {\n		float: none;\n		margin: 0 0 0 8px;\n}\n\n	/* ---- Modals ---- */\n.pg-modal__title[data-v-b6f33dab] {\n		margin: 0;\n		font-size: 16px;\n		font-weight: 600;\n}\n.pg-mfield[data-v-b6f33dab] {\n		margin-bottom: 18px;\n}\n.pg-mfield[data-v-b6f33dab]:last-of-type {\n		margin-bottom: 0;\n}\n.pg-mlabel[data-v-b6f33dab] {\n		display: block;\n		margin-bottom: 6px;\n		font-size: 13px;\n		font-weight: 600;\n		color: #1d2327;\n}\n.pg-mlabel--row[data-v-b6f33dab] {\n		display: flex;\n		align-items: center;\n}\n.pg-mlabel__remove[data-v-b6f33dab] {\n		margin-left: auto;\n		font-size: 12px;\n		font-weight: 400;\n		color: #b32d2e;\n		text-decoration: none;\n}\n.pg-mlabel__remove[data-v-b6f33dab]:hover {\n		text-decoration: underline;\n}\n.pg-iconpick[data-v-b6f33dab] {\n		display: flex;\n		align-items: center;\n		gap: 8px;\n		margin: 8px 0;\n}\n.pg-iconpick__preview[data-v-b6f33dab] {\n		margin-left: auto;\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 36px;\n		height: 36px;\n		border-radius: 4px;\n		background: #6c757d;\n}\n.pg-iconpick__preview img[data-v-b6f33dab] {\n		width: 26px;\n		height: 26px;\n		object-fit: contain;\n}\n.pg-hint[data-v-b6f33dab] {\n		margin: 8px 0 0;\n		font-size: 12px;\n		line-height: 1.5;\n		color: #787c82;\n}\n\n	/* ---- Icon picker grid ---- */\n.pg-icongrid[data-v-b6f33dab] {\n		display: flex;\n		flex-wrap: wrap;\n		gap: 8px;\n}\n.pg-icongrid__btn[data-v-b6f33dab] {\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 40px;\n		height: 40px;\n		padding: 4px;\n		/* Octicons are white SVGs — dark cell so they stay visible. */\n		background: #6c757d;\n		border: 1px solid #5a6169;\n		border-radius: 4px;\n		cursor: pointer;\n		transition: border-color 0.15s ease, background-color 0.15s ease;\n}\n.pg-icongrid__btn[data-v-b6f33dab]:hover {\n		border-color: #2271b1;\n		background: #7d868f;\n}\n.pg-icongrid__btn img[data-v-b6f33dab] {\n		width: 24px;\n		height: 24px;\n		object-fit: contain;\n}\n\n	/* ---- Delete confirm ---- */\n.pg-confirm[data-v-b6f33dab] {\n		text-align: center;\n		padding: 8px 0 4px;\n}\n.pg-confirm__icon[data-v-b6f33dab] {\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 48px;\n		height: 48px;\n		margin-bottom: 8px;\n		border-radius: 50%;\n		background: #fcf0f1;\n		color: #b32d2e;\n}\n.pg-confirm__icon .pg-ico[data-v-b6f33dab] {\n		width: 22px;\n		height: 22px;\n}\n.pg-confirm__lead[data-v-b6f33dab] {\n		margin: 0 0 4px;\n		font-size: 16px;\n		font-weight: 600;\n}\n.pg-confirm__text[data-v-b6f33dab] {\n		margin: 0;\n		color: #646970;\n}\n.pg-btn-delete[data-v-b6f33dab] {\n		color: #b32d2e;\n		border-color: #b32d2e;\n}\n.pg-btn-delete[data-v-b6f33dab]:hover {\n		background: #b32d2e;\n		color: #fff;\n		border-color: #b32d2e;\n}\n\n	/* ---- Responsive: stack columns ---- */\n@media screen and (max-width: 782px) {\n.pg-field[data-v-b6f33dab] {\n			grid-template-columns: 1fr;\n			gap: 12px;\n}\n.pg-select[data-v-b6f33dab] {\n			min-width: 0;\n			width: 100%;\n}\n}\n/*$vite$:1*/";
+	__vite_style__.textContent = "\n.anwp-pg-modal[data-v-f1e38d6c] {\n		padding: 0;\n		border: none;\n		border-radius: 4px;\n		max-width: min( 500px, calc( 100vw - 40px ) );\n		width: 100%;\n		box-shadow: 0 5px 30px rgba( 0, 0, 0, 0.3 );\n		background: #fff;\n}\n.anwp-pg-modal[data-v-f1e38d6c]::backdrop {\n		background: rgba( 0, 0, 0, 0.55 );\n}\n.anwp-pg-modal__header[data-v-f1e38d6c] {\n		border-bottom: 1px solid #eee;\n		color: #23282d;\n		font-size: 14px;\n		line-height: 1.2;\n		padding: 15px;\n}\n.anwp-pg-modal__content[data-v-f1e38d6c] {\n		padding: 10px 15px;\n		max-height: calc( 100vh - 180px );\n		overflow-y: auto;\n}\n.anwp-pg-modal__footer[data-v-f1e38d6c] {\n		display: flex;\n		align-items: center;\n		justify-content: flex-end;\n		gap: 8px;\n		border-top: 1px solid #e4e6e8;\n		padding: 12px 15px;\n		background: #f6f7f7;\n}\n\n.anwp-pg-toggle[data-v-3e93f809] {\n		position: relative;\n		display: inline-block;\n		width: var( --anwp-pg-toggle-width );\n		height: var( --anwp-pg-toggle-height );\n		cursor: pointer;\n		user-select: none;\n}\n.anwp-pg-toggle__input[data-v-3e93f809] {\n		position: absolute;\n		width: 0;\n		height: 0;\n		margin: 0;\n		opacity: 0;\n}\n.anwp-pg-toggle__track[data-v-3e93f809] {\n		position: absolute;\n		inset: 0;\n		border-radius: calc( var( --anwp-pg-toggle-height ) / 2 );\n		background-color: #bfcbd9;\n		transition: background-color 0.2s ease;\n}\n.anwp-pg-toggle__input:checked ~ .anwp-pg-toggle__track[data-v-3e93f809] {\n		background-color: var( --anwp-pg-toggle-color );\n}\n.anwp-pg-toggle__input:focus-visible ~ .anwp-pg-toggle__track[data-v-3e93f809] {\n		box-shadow: 0 0 0 2px rgba( 130, 199, 235, 0.7 );\n}\n.anwp-pg-toggle__thumb[data-v-3e93f809] {\n		position: absolute;\n		top: 2px;\n		left: 2px;\n		width: calc( var( --anwp-pg-toggle-height ) - 4px );\n		height: calc( var( --anwp-pg-toggle-height ) - 4px );\n		border-radius: 50%;\n		background-color: #fff;\n		box-shadow: 0 1px 3px rgba( 0, 0, 0, 0.4 );\n		transition: transform 0.2s ease;\n}\n.anwp-pg-toggle__input:checked ~ .anwp-pg-toggle__track .anwp-pg-toggle__thumb[data-v-3e93f809] {\n		transform: translateX( calc( var( --anwp-pg-toggle-width ) - var( --anwp-pg-toggle-height ) ) );\n}\n.anwp-pg-toggle__label[data-v-3e93f809] {\n		position: absolute;\n		top: 0;\n		line-height: var( --anwp-pg-toggle-height );\n		font-size: var( --anwp-pg-toggle-font-size );\n		color: #fff;\n		white-space: nowrap;\n		opacity: 0;\n		transition: opacity 0.2s ease;\n}\n.anwp-pg-toggle__label--on[data-v-3e93f809] {\n		left: 0;\n		padding-left: 10px;\n}\n.anwp-pg-toggle__label--off[data-v-3e93f809] {\n		right: 0;\n		padding-right: 10px;\n}\n.anwp-pg-toggle__input:checked ~ .anwp-pg-toggle__track .anwp-pg-toggle__label--on[data-v-3e93f809] {\n		opacity: 1;\n}\n.anwp-pg-toggle__input:not( :checked ) ~ .anwp-pg-toggle__track .anwp-pg-toggle__label--off[data-v-3e93f809] {\n		opacity: 1;\n}\n\n.anwp-pg-toast-host[data-v-a9e37466] {\n		position: fixed;\n		top: 40px;\n		right: 16px;\n		z-index: 100100;\n		display: flex;\n		flex-direction: column;\n		gap: 8px;\n		max-width: 360px;\n		pointer-events: none;\n}\n.anwp-pg-toast[data-v-a9e37466] {\n		pointer-events: auto;\n		padding: 12px 16px;\n		border-radius: 4px;\n		color: #fff;\n		font-size: 14px;\n		line-height: 1.4;\n		box-shadow: 0 2px 8px rgba( 0, 0, 0, 0.25 );\n		cursor: pointer;\n		word-break: break-word;\n}\n.anwp-pg-toast--success[data-v-a9e37466] {\n		background-color: #51a351;\n}\n.anwp-pg-toast--warning[data-v-a9e37466] {\n		background-color: #f89406;\n}\n.anwp-pg-toast--error[data-v-a9e37466] {\n		background-color: #bd362f;\n}\n\n	/* Enter / leave transitions */\n.anwp-pg-toast-enter-active[data-v-a9e37466],\n	.anwp-pg-toast-leave-active[data-v-a9e37466] {\n		transition: opacity 0.25s ease, transform 0.25s ease;\n}\n.anwp-pg-toast-enter-from[data-v-a9e37466],\n	.anwp-pg-toast-leave-to[data-v-a9e37466] {\n		opacity: 0;\n		transform: translateX( 20px );\n}\n\n.pg-settings[data-v-4875e9c4] {\n		max-width: 920px;\n		color: #1d2327;\n		font-size: 14px;\n}\n\n	/* ---- Field rows: split-column (label left, control right) ---- */\n.pg-field[data-v-4875e9c4] {\n		display: grid;\n		grid-template-columns: minmax(0, 300px) minmax(0, 1fr);\n		gap: 8px 40px;\n		padding: 24px 0;\n		border-top: 1px solid #e4e6e8;\n		align-items: start;\n}\n.pg-field[data-v-4875e9c4]:first-child {\n		border-top: 0;\n		padding-top: 8px;\n}\n.pg-field__label[data-v-4875e9c4] {\n		display: block;\n		font-size: 14px;\n		font-weight: 600;\n		line-height: 1.4;\n		color: #1d2327;\n}\n.pg-field__desc[data-v-4875e9c4] {\n		margin: 6px 0 0;\n		font-size: 13px;\n		line-height: 1.5;\n		color: #646970;\n}\n.pg-field__desc[data-v-4875e9c4] a {\n		color: #2271b1;\n}\n.pg-field__control[data-v-4875e9c4] {\n		min-width: 0;\n}\n\n	/* ---- Selects ---- */\n.pg-select[data-v-4875e9c4] {\n		min-width: 260px;\n		max-width: 100%;\n		height: 34px;\n		padding: 0 24px 0 10px;\n}\n.pg-select--full[data-v-4875e9c4] {\n		width: 100%;\n		min-width: 0;\n}\n\n	/* ---- Default featured image ---- */\n.pg-image[data-v-4875e9c4] {\n		display: flex;\n		align-items: flex-start;\n		gap: 16px;\n}\n.pg-image__preview[data-v-4875e9c4] {\n		display: flex;\n		flex-direction: column;\n		align-items: center;\n		gap: 4px;\n}\n.pg-image__preview img[data-v-4875e9c4] {\n		width: 110px;\n		height: 80px;\n		object-fit: contain;\n		padding: 4px;\n		border: 1px solid #dcdcde;\n		border-radius: 4px;\n		background: #fff;\n}\n.pg-image__remove[data-v-4875e9c4] {\n		font-size: 12px;\n		color: #b32d2e;\n		text-decoration: none;\n}\n.pg-image__remove[data-v-4875e9c4]:hover {\n		text-decoration: underline;\n}\n\n	/* ---- Lists (CPT + Post Icons) ---- */\n.pg-list[data-v-4875e9c4] {\n		margin: 0 0 12px;\n		padding: 0;\n		list-style: none;\n		border: 1px solid #e0e0e2;\n		border-radius: 6px;\n		overflow: hidden;\n}\n.pg-list__item[data-v-4875e9c4] {\n		display: flex;\n		align-items: center;\n		gap: 12px;\n		padding: 10px 12px;\n		background: #fff;\n		border-top: 1px solid #f0f0f1;\n}\n.pg-list__item[data-v-4875e9c4]:first-child {\n		border-top: 0;\n}\n.pg-list__item[data-v-4875e9c4]:nth-child(even) {\n		background: #fbfbfc;\n}\n.pg-list__icon[data-v-4875e9c4] {\n		flex-shrink: 0;\n		width: 32px;\n		height: 32px;\n		display: flex;\n		align-items: center;\n		justify-content: center;\n		border-radius: 4px;\n		/* Octicons are white SVGs — dark chip so they stay visible. */\n		background: #6c757d;\n}\n.pg-list__icon img[data-v-4875e9c4] {\n		width: 22px;\n		height: 22px;\n		object-fit: contain;\n}\n.pg-list__title[data-v-4875e9c4] {\n		font-weight: 600;\n		color: #1d2327;\n}\n.pg-list__title--cap[data-v-4875e9c4] {\n		text-transform: capitalize;\n}\n.pg-list__muted[data-v-4875e9c4] {\n		font-weight: 400;\n		color: #787c82;\n}\n.pg-list__meta[data-v-4875e9c4] {\n		color: #646970;\n		font-size: 13px;\n}\n.pg-list__meta--cap[data-v-4875e9c4] {\n		text-transform: capitalize;\n}\n.pg-list__actions[data-v-4875e9c4] {\n		margin-left: auto;\n		display: flex;\n		gap: 6px;\n		flex-shrink: 0;\n}\n.pg-empty[data-v-4875e9c4] {\n		margin: 0 0 12px;\n		color: #787c82;\n		font-style: italic;\n}\n\n	/* ---- Icon buttons ---- */\n.pg-icon-btn[data-v-4875e9c4] {\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 32px;\n		height: 32px;\n		padding: 0;\n		background: #fff;\n		border: 1px solid #c3c4c7;\n		border-radius: 4px;\n		color: #50575e;\n		cursor: pointer;\n		transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;\n}\n.pg-icon-btn[data-v-4875e9c4]:hover {\n		border-color: #2271b1;\n		color: #2271b1;\n}\n.pg-icon-btn--danger[data-v-4875e9c4]:hover {\n		border-color: #b32d2e;\n		color: #b32d2e;\n		background: #fcf0f1;\n}\n.pg-ico[data-v-4875e9c4] {\n		width: 16px;\n		height: 16px;\n		fill: currentColor;\n}\n\n	/* ---- Add button ---- */\n.pg-add-btn[data-v-4875e9c4] {\n		display: inline-flex;\n		align-items: center;\n		gap: 4px;\n}\n.pg-add-btn__plus[data-v-4875e9c4] {\n		font-size: 16px;\n		line-height: 1;\n		font-weight: 600;\n}\n\n	/* ---- Save action bar ---- */\n.pg-actions[data-v-4875e9c4] {\n		display: flex;\n		align-items: center;\n		margin-top: 8px;\n		padding-top: 24px;\n		border-top: 1px solid #e4e6e8;\n}\n.pg-spinner[data-v-4875e9c4] {\n		float: none;\n		margin: 0 0 0 8px;\n}\n\n	/* ---- Modals ---- */\n.pg-modal__title[data-v-4875e9c4] {\n		margin: 0;\n		font-size: 16px;\n		font-weight: 600;\n}\n.pg-mfield[data-v-4875e9c4] {\n		margin-bottom: 18px;\n}\n.pg-mfield[data-v-4875e9c4]:last-of-type {\n		margin-bottom: 0;\n}\n.pg-mlabel[data-v-4875e9c4] {\n		display: block;\n		margin-bottom: 6px;\n		font-size: 13px;\n		font-weight: 600;\n		color: #1d2327;\n}\n.pg-mlabel--row[data-v-4875e9c4] {\n		display: flex;\n		align-items: center;\n}\n.pg-mlabel__remove[data-v-4875e9c4] {\n		margin-left: auto;\n		font-size: 12px;\n		font-weight: 400;\n		color: #b32d2e;\n		text-decoration: none;\n}\n.pg-mlabel__remove[data-v-4875e9c4]:hover {\n		text-decoration: underline;\n}\n.pg-iconpick[data-v-4875e9c4] {\n		display: flex;\n		align-items: center;\n		gap: 8px;\n		margin: 8px 0;\n}\n.pg-iconpick__preview[data-v-4875e9c4] {\n		margin-left: auto;\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 36px;\n		height: 36px;\n		border-radius: 4px;\n		background: #6c757d;\n}\n.pg-iconpick__preview img[data-v-4875e9c4] {\n		width: 26px;\n		height: 26px;\n		object-fit: contain;\n}\n.pg-hint[data-v-4875e9c4] {\n		margin: 8px 0 0;\n		font-size: 12px;\n		line-height: 1.5;\n		color: #787c82;\n}\n\n	/* ---- Icon picker grid ---- */\n.pg-icongrid[data-v-4875e9c4] {\n		display: flex;\n		flex-wrap: wrap;\n		gap: 8px;\n}\n.pg-icongrid__btn[data-v-4875e9c4] {\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 40px;\n		height: 40px;\n		padding: 4px;\n		/* Octicons are white SVGs — dark cell so they stay visible. */\n		background: #6c757d;\n		border: 1px solid #5a6169;\n		border-radius: 4px;\n		cursor: pointer;\n		transition: border-color 0.15s ease, background-color 0.15s ease;\n}\n.pg-icongrid__btn[data-v-4875e9c4]:hover {\n		border-color: #2271b1;\n		background: #7d868f;\n}\n.pg-icongrid__btn img[data-v-4875e9c4] {\n		width: 24px;\n		height: 24px;\n		object-fit: contain;\n}\n\n	/* ---- Delete confirm ---- */\n.pg-confirm[data-v-4875e9c4] {\n		text-align: center;\n		padding: 8px 0 4px;\n}\n.pg-confirm__icon[data-v-4875e9c4] {\n		display: inline-flex;\n		align-items: center;\n		justify-content: center;\n		width: 48px;\n		height: 48px;\n		margin-bottom: 8px;\n		border-radius: 50%;\n		background: #fcf0f1;\n		color: #b32d2e;\n}\n.pg-confirm__icon .pg-ico[data-v-4875e9c4] {\n		width: 22px;\n		height: 22px;\n}\n.pg-confirm__lead[data-v-4875e9c4] {\n		margin: 0 0 4px;\n		font-size: 16px;\n		font-weight: 600;\n}\n.pg-confirm__text[data-v-4875e9c4] {\n		margin: 0;\n		color: #646970;\n}\n.pg-btn-delete[data-v-4875e9c4] {\n		color: #b32d2e;\n		border-color: #b32d2e;\n}\n.pg-btn-delete[data-v-4875e9c4]:hover {\n		background: #b32d2e;\n		color: #fff;\n		border-color: #b32d2e;\n}\n\n	/* ---- Responsive: stack columns ---- */\n@media screen and (max-width: 782px) {\n.pg-field[data-v-4875e9c4] {\n			grid-template-columns: 1fr;\n			gap: 12px;\n}\n.pg-select[data-v-4875e9c4] {\n			min-width: 0;\n			width: 100%;\n}\n}\n/*$vite$:1*/";
 	document.head.appendChild(__vite_style__);
 	// node_modules/@vue/shared/dist/shared.esm-bundler.js
 	/**
@@ -5334,36 +5334,44 @@
 	var _hoisted_55 = { class: "pg-field__label" };
 	var _hoisted_56 = ["innerHTML"];
 	var _hoisted_57 = { class: "pg-field__control" };
-	var _hoisted_58 = { class: "pg-actions" };
-	var _hoisted_59 = ["disabled"];
-	var _hoisted_60 = { class: "pg-modal__title" };
-	var _hoisted_61 = {
+	var _hoisted_58 = {
+		key: 6,
+		class: "pg-field"
+	};
+	var _hoisted_59 = { class: "pg-field__info" };
+	var _hoisted_60 = { class: "pg-field__label" };
+	var _hoisted_61 = ["innerHTML"];
+	var _hoisted_62 = { class: "pg-field__control" };
+	var _hoisted_63 = { class: "pg-actions" };
+	var _hoisted_64 = ["disabled"];
+	var _hoisted_65 = { class: "pg-modal__title" };
+	var _hoisted_66 = {
 		key: 0,
 		class: "pg-icongrid"
 	};
-	var _hoisted_62 = ["title", "onClick"];
-	var _hoisted_63 = ["src"];
-	var _hoisted_64 = { class: "pg-mfield" };
-	var _hoisted_65 = { class: "pg-mfield" };
-	var _hoisted_66 = ["value"];
-	var _hoisted_67 = { class: "pg-mfield" };
-	var _hoisted_68 = { class: "pg-mlabel pg-mlabel--row" };
-	var _hoisted_69 = { class: "pg-iconpick" };
-	var _hoisted_70 = {
+	var _hoisted_67 = ["title", "onClick"];
+	var _hoisted_68 = ["src"];
+	var _hoisted_69 = { class: "pg-mfield" };
+	var _hoisted_70 = { class: "pg-mfield" };
+	var _hoisted_71 = ["value"];
+	var _hoisted_72 = { class: "pg-mfield" };
+	var _hoisted_73 = { class: "pg-mlabel pg-mlabel--row" };
+	var _hoisted_74 = { class: "pg-iconpick" };
+	var _hoisted_75 = {
 		key: 0,
 		class: "pg-iconpick__preview"
 	};
-	var _hoisted_71 = ["src"];
-	var _hoisted_72 = {
+	var _hoisted_76 = ["src"];
+	var _hoisted_77 = {
 		key: 1,
 		class: "pg-iconpick__preview"
 	};
-	var _hoisted_73 = ["src"];
-	var _hoisted_74 = { class: "pg-mfield" };
-	var _hoisted_75 = ["value"];
-	var _hoisted_76 = { class: "pg-mfield" };
-	var _hoisted_77 = ["value"];
-	var _hoisted_78 = { class: "pg-mfield" };
+	var _hoisted_78 = ["src"];
+	var _hoisted_79 = { class: "pg-mfield" };
+	var _hoisted_80 = ["value"];
+	var _hoisted_81 = { class: "pg-mfield" };
+	var _hoisted_82 = ["value"];
+	var _hoisted_83 = { class: "pg-mfield" };
 	var Settings_default = /*#__PURE__*/ _plugin_vue_export_helper_default({
 		__name: "Settings",
 		setup(__props) {
@@ -5376,6 +5384,7 @@
 			const pg_options = /* @__PURE__ */ reactive(structuredClone(window._anwp_pg_settings_data));
 			pg_options.show_category_color = "yes" === pg_options.show_category_color;
 			pg_options.link_open_new_tab = "yes" === pg_options.link_open_new_tab;
+			pg_options.ai_agent_tools = "yes" === pg_options.ai_agent_tools;
 			const activeRequest = /* @__PURE__ */ ref(false);
 			const modalPostIconData = /* @__PURE__ */ ref({});
 			const modalPostIconSelectMode = /* @__PURE__ */ ref(false);
@@ -5603,7 +5612,7 @@
 						id: "anwp-pg-input-category-ordering",
 						class: "pg-select",
 						"onUpdate:modelValue": _cache[1] || (_cache[1] = ($event) => pg_options.category_ordering = $event)
-					}, [..._cache[18] || (_cache[18] = [
+					}, [..._cache[19] || (_cache[19] = [
 						createBaseVNode("option", { value: "" }, "- default -", -1),
 						createBaseVNode("option", { value: "parent_children" }, "Parent > Children", -1),
 						createBaseVNode("option", { value: "children_parent" }, "Children > Parent", -1)
@@ -5630,7 +5639,7 @@
 						id: "anwp-pg-input-image-rendering",
 						class: "pg-select",
 						"onUpdate:modelValue": _cache[4] || (_cache[4] = ($event) => pg_options.image_rendering = $event)
-					}, [..._cache[19] || (_cache[19] = [createBaseVNode("option", { value: "img" }, "\"img\" tag", -1), createBaseVNode("option", { value: "div_bg" }, "div tag with image background", -1)])], 512), [[vModelSelect, pg_options.image_rendering]])])])) : createCommentVNode("", true),
+					}, [..._cache[20] || (_cache[20] = [createBaseVNode("option", { value: "img" }, "\"img\" tag", -1), createBaseVNode("option", { value: "div_bg" }, "div tag with image background", -1)])], 512), [[vModelSelect, pg_options.image_rendering]])])])) : createCommentVNode("", true),
 					unref(fields).cpt_support ? (openBlock(), createElementBlock("div", _hoisted_25, [createBaseVNode("div", _hoisted_26, [createBaseVNode("label", _hoisted_27, toDisplayString(unref(fields).cpt_support.label), 1), createBaseVNode("p", {
 						class: "pg-field__desc",
 						innerHTML: unref(fields).cpt_support.description
@@ -5646,18 +5655,18 @@
 								type: "button",
 								title: "Edit",
 								onClick: withModifiers(($event) => editSupportedCPT(cpt_index), ["prevent"])
-							}, [..._cache[20] || (_cache[20] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-pencil" })], -1)])], 8, _hoisted_35), createBaseVNode("button", {
+							}, [..._cache[21] || (_cache[21] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-pencil" })], -1)])], 8, _hoisted_35), createBaseVNode("button", {
 								class: "pg-icon-btn pg-icon-btn--danger",
 								type: "button",
 								title: "Delete",
 								onClick: withModifiers(($event) => modalCPTDeleteConfirmOpen(cpt_index), ["prevent"])
-							}, [..._cache[21] || (_cache[21] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-trash" })], -1)])], 8, _hoisted_36)])
+							}, [..._cache[22] || (_cache[22] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-trash" })], -1)])], 8, _hoisted_36)])
 						]);
 					}), 128))])) : (openBlock(), createElementBlock("p", _hoisted_37, toDisplayString("— no CPTs added —"))), createBaseVNode("button", {
 						type: "button",
 						class: "button button-secondary pg-add-btn",
 						onClick: _cache[5] || (_cache[5] = withModifiers(($event) => editSupportedCPT(), ["prevent"]))
-					}, [..._cache[22] || (_cache[22] = [createBaseVNode("span", { class: "pg-add-btn__plus" }, "+", -1), createTextVNode(" Add CPT ", -1)])])])])) : createCommentVNode("", true),
+					}, [..._cache[23] || (_cache[23] = [createBaseVNode("span", { class: "pg-add-btn__plus" }, "+", -1), createTextVNode(" Add CPT ", -1)])])])])) : createCommentVNode("", true),
 					unref(fields).post_icons ? (openBlock(), createElementBlock("div", _hoisted_38, [createBaseVNode("div", _hoisted_39, [createBaseVNode("label", _hoisted_40, toDisplayString(unref(fields).post_icons.label), 1), createBaseVNode("p", {
 						class: "pg-field__desc",
 						innerHTML: unref(fields).post_icons.description
@@ -5682,18 +5691,18 @@
 								type: "button",
 								title: "Edit",
 								onClick: withModifiers(($event) => editPostIconRule(post_icon_index), ["prevent"])
-							}, [..._cache[23] || (_cache[23] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-pencil" })], -1)])], 8, _hoisted_50), createBaseVNode("button", {
+							}, [..._cache[24] || (_cache[24] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-pencil" })], -1)])], 8, _hoisted_50), createBaseVNode("button", {
 								class: "pg-icon-btn pg-icon-btn--danger",
 								type: "button",
 								title: "Delete",
 								onClick: withModifiers(($event) => modalPostIconDeleteConfirmOpen(post_icon_index), ["prevent"])
-							}, [..._cache[24] || (_cache[24] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-trash" })], -1)])], 8, _hoisted_51)])
+							}, [..._cache[25] || (_cache[25] = [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-trash" })], -1)])], 8, _hoisted_51)])
 						]);
 					}), 128))])) : (openBlock(), createElementBlock("p", _hoisted_52, toDisplayString("— no rules created —"))), createBaseVNode("button", {
 						type: "button",
 						class: "button button-secondary pg-add-btn",
 						onClick: _cache[6] || (_cache[6] = withModifiers(($event) => editPostIconRule(), ["prevent"]))
-					}, [..._cache[25] || (_cache[25] = [createBaseVNode("span", { class: "pg-add-btn__plus" }, "+", -1), createTextVNode(" Add New Rule ", -1)])])])])) : createCommentVNode("", true),
+					}, [..._cache[26] || (_cache[26] = [createBaseVNode("span", { class: "pg-add-btn__plus" }, "+", -1), createTextVNode(" Add New Rule ", -1)])])])])) : createCommentVNode("", true),
 					unref(fields).link_open_new_tab ? (openBlock(), createElementBlock("div", _hoisted_53, [createBaseVNode("div", _hoisted_54, [createBaseVNode("label", _hoisted_55, toDisplayString(unref(fields).link_open_new_tab.label), 1), createBaseVNode("p", {
 						class: "pg-field__desc",
 						innerHTML: unref(fields).link_open_new_tab.description
@@ -5709,22 +5718,37 @@
 						"off-label",
 						"aria-label"
 					])])])) : createCommentVNode("", true),
-					createBaseVNode("div", _hoisted_58, [createBaseVNode("button", {
+					unref(fields).ai_agent_tools ? (openBlock(), createElementBlock("div", _hoisted_58, [createBaseVNode("div", _hoisted_59, [createBaseVNode("label", _hoisted_60, toDisplayString(unref(fields).ai_agent_tools.label), 1), createBaseVNode("p", {
+						class: "pg-field__desc",
+						innerHTML: unref(fields).ai_agent_tools.description
+					}, null, 8, _hoisted_61)]), createBaseVNode("div", _hoisted_62, [createVNode(BaseToggle_default, {
+						modelValue: pg_options.ai_agent_tools,
+						"onUpdate:modelValue": _cache[8] || (_cache[8] = ($event) => pg_options.ai_agent_tools = $event),
+						"on-label": unref(l10n).on,
+						"off-label": unref(l10n).off,
+						"aria-label": unref(fields).ai_agent_tools.label
+					}, null, 8, [
+						"modelValue",
+						"on-label",
+						"off-label",
+						"aria-label"
+					])])])) : createCommentVNode("", true),
+					createBaseVNode("div", _hoisted_63, [createBaseVNode("button", {
 						class: "button button-primary button-large",
 						type: "button",
 						onClick: withModifiers(saveOptions, ["prevent"]),
 						disabled: activeRequest.value
-					}, toDisplayString(unref(l10n).save_options), 9, _hoisted_59), createBaseVNode("span", { class: normalizeClass(["spinner pg-spinner", { "is-active": activeRequest.value }]) }, null, 2)]),
+					}, toDisplayString(unref(l10n).save_options), 9, _hoisted_64), createBaseVNode("span", { class: normalizeClass(["spinner pg-spinner", { "is-active": activeRequest.value }]) }, null, 2)]),
 					createVNode(BaseModal_default, {
 						ref_key: "modalPostIconRef",
 						ref: modalPostIconRef
 					}, {
-						header: withCtx(() => [createBaseVNode("h3", _hoisted_60, toDisplayString(modalPostIconSelectMode.value ? "Select Icon" : "Add / Edit Rule"), 1)]),
+						header: withCtx(() => [createBaseVNode("h3", _hoisted_65, toDisplayString(modalPostIconSelectMode.value ? "Select Icon" : "Add / Edit Rule"), 1)]),
 						footer: withCtx(() => [modalPostIconSelectMode.value ? (openBlock(), createElementBlock("button", {
 							key: 0,
 							type: "button",
 							class: "button button-secondary",
-							onClick: _cache[13] || (_cache[13] = withModifiers(($event) => modalPostIconSelectMode.value = false, ["prevent"]))
+							onClick: _cache[14] || (_cache[14] = withModifiers(($event) => modalPostIconSelectMode.value = false, ["prevent"]))
 						}, "Cancel")) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [createBaseVNode("button", {
 							onClick: withModifiers(addPostIconRule, ["prevent"]),
 							type: "button",
@@ -5734,7 +5758,7 @@
 							class: "button button-secondary",
 							onClick: withModifiers(closePostIconModal, ["prevent"])
 						}, "Close")], 64))]),
-						default: withCtx(() => [modalPostIconSelectMode.value ? (openBlock(), createElementBlock("div", _hoisted_61, [(openBlock(true), createElementBlock(Fragment, null, renderList(unref(octiIcons), (octiIcon) => {
+						default: withCtx(() => [modalPostIconSelectMode.value ? (openBlock(), createElementBlock("div", _hoisted_66, [(openBlock(true), createElementBlock(Fragment, null, renderList(unref(octiIcons), (octiIcon) => {
 							return openBlock(), createElementBlock("button", {
 								type: "button",
 								class: "pg-icongrid__btn",
@@ -5744,62 +5768,62 @@
 							}, [createBaseVNode("img", {
 								src: octiIcon.url,
 								alt: "icon"
-							}, null, 8, _hoisted_63)], 8, _hoisted_62);
+							}, null, 8, _hoisted_68)], 8, _hoisted_67);
 						}), 128))])) : (openBlock(), createElementBlock(Fragment, { key: 1 }, [
-							createBaseVNode("div", _hoisted_64, [_cache[27] || (_cache[27] = createBaseVNode("label", {
+							createBaseVNode("div", _hoisted_69, [_cache[28] || (_cache[28] = createBaseVNode("label", {
 								class: "pg-mlabel",
 								for: "anwp-pg-input-rule-type"
 							}, "Rule Type", -1)), withDirectives(createBaseVNode("select", {
 								id: "anwp-pg-input-rule-type",
 								class: "pg-select pg-select--full",
-								"onUpdate:modelValue": _cache[8] || (_cache[8] = ($event) => modalPostIconData.value.type = $event),
-								onChange: _cache[9] || (_cache[9] = ($event) => modalPostIconData.value.type_id = "")
-							}, [..._cache[26] || (_cache[26] = [
+								"onUpdate:modelValue": _cache[9] || (_cache[9] = ($event) => modalPostIconData.value.type = $event),
+								onChange: _cache[10] || (_cache[10] = ($event) => modalPostIconData.value.type_id = "")
+							}, [..._cache[27] || (_cache[27] = [
 								createBaseVNode("option", { value: "" }, "- select -", -1),
 								createBaseVNode("option", { value: "category" }, "Category", -1),
 								createBaseVNode("option", { value: "tag" }, "Tag", -1),
 								createBaseVNode("option", { value: "post_format" }, "Post Format", -1)
 							])], 544), [[vModelSelect, modalPostIconData.value.type]])]),
-							createBaseVNode("div", _hoisted_65, [_cache[29] || (_cache[29] = createBaseVNode("label", {
+							createBaseVNode("div", _hoisted_70, [_cache[30] || (_cache[30] = createBaseVNode("label", {
 								class: "pg-mlabel",
 								for: "anwp-pg-input-rule-type-value"
 							}, "Rule Type Value", -1)), withDirectives(createBaseVNode("select", {
 								class: "pg-select pg-select--full",
-								"onUpdate:modelValue": _cache[10] || (_cache[10] = ($event) => modalPostIconData.value.type_id = $event),
+								"onUpdate:modelValue": _cache[11] || (_cache[11] = ($event) => modalPostIconData.value.type_id = $event),
 								id: "anwp-pg-input-rule-type-value"
-							}, [_cache[28] || (_cache[28] = createBaseVNode("option", { value: "" }, "- select -", -1)), (openBlock(true), createElementBlock(Fragment, null, renderList(modalTypeOptions.value, (type_option) => {
+							}, [_cache[29] || (_cache[29] = createBaseVNode("option", { value: "" }, "- select -", -1)), (openBlock(true), createElementBlock(Fragment, null, renderList(modalTypeOptions.value, (type_option) => {
 								return openBlock(), createElementBlock("option", {
 									value: type_option.id,
 									key: type_option.id
-								}, toDisplayString(type_option.title), 9, _hoisted_66);
+								}, toDisplayString(type_option.title), 9, _hoisted_71);
 							}), 128))], 512), [[vModelSelect, modalPostIconData.value.type_id]])]),
-							createBaseVNode("div", _hoisted_67, [
-								createBaseVNode("div", _hoisted_68, [_cache[30] || (_cache[30] = createBaseVNode("span", null, "Post Icon", -1)), modalPostIconData.value.icon || modalPostIconData.value.custom_icon ? (openBlock(), createElementBlock("a", {
+							createBaseVNode("div", _hoisted_72, [
+								createBaseVNode("div", _hoisted_73, [_cache[31] || (_cache[31] = createBaseVNode("span", null, "Post Icon", -1)), modalPostIconData.value.icon || modalPostIconData.value.custom_icon ? (openBlock(), createElementBlock("a", {
 									key: 0,
 									href: "#",
 									class: "pg-mlabel__remove",
 									onClick: withModifiers(deletePostIcon, ["prevent"])
 								}, "remove icon")) : createCommentVNode("", true)]),
-								createBaseVNode("div", _hoisted_69, [
+								createBaseVNode("div", _hoisted_74, [
 									createBaseVNode("button", {
 										type: "button",
 										class: "button button-secondary",
-										onClick: _cache[11] || (_cache[11] = ($event) => modalPostIconSelectMode.value = true)
+										onClick: _cache[12] || (_cache[12] = ($event) => modalPostIconSelectMode.value = true)
 									}, "Select Icon"),
 									createBaseVNode("button", {
 										type: "button",
 										class: "button button-secondary",
-										onClick: _cache[12] || (_cache[12] = ($event) => openMedia("post_icons"))
+										onClick: _cache[13] || (_cache[13] = ($event) => openMedia("post_icons"))
 									}, "Load Custom Icon"),
-									modalPostIconData.value.icon && mapSlugToIconUrl.value[modalPostIconData.value.icon] ? (openBlock(), createElementBlock("span", _hoisted_70, [createBaseVNode("img", {
+									modalPostIconData.value.icon && mapSlugToIconUrl.value[modalPostIconData.value.icon] ? (openBlock(), createElementBlock("span", _hoisted_75, [createBaseVNode("img", {
 										src: mapSlugToIconUrl.value[modalPostIconData.value.icon],
 										alt: "post icon"
-									}, null, 8, _hoisted_71)])) : modalPostIconData.value.custom_icon ? (openBlock(), createElementBlock("span", _hoisted_72, [createBaseVNode("img", {
+									}, null, 8, _hoisted_76)])) : modalPostIconData.value.custom_icon ? (openBlock(), createElementBlock("span", _hoisted_77, [createBaseVNode("img", {
 										src: modalPostIconData.value.custom_icon,
 										alt: "post icon"
-									}, null, 8, _hoisted_73)])) : createCommentVNode("", true)
+									}, null, 8, _hoisted_78)])) : createCommentVNode("", true)
 								]),
-								_cache[31] || (_cache[31] = createBaseVNode("p", { class: "pg-hint" }, [
+								_cache[32] || (_cache[32] = createBaseVNode("p", { class: "pg-hint" }, [
 									createBaseVNode("b", null, "Select Icon"),
 									createTextVNode(" - select from a list of predefined icons"),
 									createBaseVNode("br"),
@@ -5814,7 +5838,7 @@
 						ref_key: "modalCPTRef",
 						ref: modalCPTRef
 					}, {
-						header: withCtx(() => [..._cache[32] || (_cache[32] = [createBaseVNode("h3", { class: "pg-modal__title" }, "Add / Edit CPT", -1)])]),
+						header: withCtx(() => [..._cache[33] || (_cache[33] = [createBaseVNode("h3", { class: "pg-modal__title" }, "Add / Edit CPT", -1)])]),
 						footer: withCtx(() => [createBaseVNode("button", {
 							onClick: withModifiers(addCPTSupport, ["prevent"]),
 							type: "button",
@@ -5825,45 +5849,45 @@
 							onClick: withModifiers(closeCPTModal, ["prevent"])
 						}, "Close")]),
 						default: withCtx(() => [
-							createBaseVNode("div", _hoisted_74, [_cache[34] || (_cache[34] = createBaseVNode("label", {
+							createBaseVNode("div", _hoisted_79, [_cache[35] || (_cache[35] = createBaseVNode("label", {
 								class: "pg-mlabel",
 								for: "anwp-pg-input-cpt"
 							}, "CPT Name", -1)), withDirectives(createBaseVNode("select", {
 								id: "anwp-pg-input-cpt",
 								class: "pg-select pg-select--full",
-								"onUpdate:modelValue": _cache[14] || (_cache[14] = ($event) => modalCPTData.value.name = $event),
-								onChange: _cache[15] || (_cache[15] = ($event) => cptSetDefaultImage())
-							}, [_cache[33] || (_cache[33] = createBaseVNode("option", { value: "" }, "- select -", -1)), (openBlock(true), createElementBlock(Fragment, null, renderList(unref(cpt_options), (cpt_option) => {
+								"onUpdate:modelValue": _cache[15] || (_cache[15] = ($event) => modalCPTData.value.name = $event),
+								onChange: _cache[16] || (_cache[16] = ($event) => cptSetDefaultImage())
+							}, [_cache[34] || (_cache[34] = createBaseVNode("option", { value: "" }, "- select -", -1)), (openBlock(true), createElementBlock(Fragment, null, renderList(unref(cpt_options), (cpt_option) => {
 								return openBlock(), createElementBlock("option", {
 									value: cpt_option.name,
 									key: cpt_option.name
-								}, toDisplayString(cpt_option.label), 9, _hoisted_75);
+								}, toDisplayString(cpt_option.label), 9, _hoisted_80);
 							}), 128))], 544), [[vModelSelect, modalCPTData.value.name]])]),
-							createBaseVNode("div", _hoisted_76, [
-								_cache[36] || (_cache[36] = createBaseVNode("label", {
+							createBaseVNode("div", _hoisted_81, [
+								_cache[37] || (_cache[37] = createBaseVNode("label", {
 									class: "pg-mlabel",
 									for: "anwp-pg-input-img-meta-value"
 								}, "Image Meta Field", -1)),
 								withDirectives(createBaseVNode("select", {
 									class: "pg-select pg-select--full",
-									"onUpdate:modelValue": _cache[16] || (_cache[16] = ($event) => modalCPTData.value.image_meta = $event),
+									"onUpdate:modelValue": _cache[17] || (_cache[17] = ($event) => modalCPTData.value.image_meta = $event),
 									id: "anwp-pg-input-img-meta-value"
-								}, [_cache[35] || (_cache[35] = createBaseVNode("option", { value: "" }, "- select -", -1)), (openBlock(true), createElementBlock(Fragment, null, renderList(cptImageFields.value, (img_meta) => {
+								}, [_cache[36] || (_cache[36] = createBaseVNode("option", { value: "" }, "- select -", -1)), (openBlock(true), createElementBlock(Fragment, null, renderList(cptImageFields.value, (img_meta) => {
 									return openBlock(), createElementBlock("option", {
 										value: img_meta,
 										key: img_meta
-									}, toDisplayString(img_meta), 9, _hoisted_77);
+									}, toDisplayString(img_meta), 9, _hoisted_82);
 								}), 128))], 512), [[vModelSelect, modalCPTData.value.image_meta]]),
-								_cache[37] || (_cache[37] = createBaseVNode("p", { class: "pg-hint" }, " Different CPTs store images in different ways. Select the appropriate image metadata field and image type. ", -1))
+								_cache[38] || (_cache[38] = createBaseVNode("p", { class: "pg-hint" }, " Different CPTs store images in different ways. Select the appropriate image metadata field and image type. ", -1))
 							]),
-							createBaseVNode("div", _hoisted_78, [_cache[39] || (_cache[39] = createBaseVNode("label", {
+							createBaseVNode("div", _hoisted_83, [_cache[40] || (_cache[40] = createBaseVNode("label", {
 								class: "pg-mlabel",
 								for: "anwp-pg-input-cpt-image-type-value"
 							}, "Image Type", -1)), withDirectives(createBaseVNode("select", {
 								class: "pg-select pg-select--full",
-								"onUpdate:modelValue": _cache[17] || (_cache[17] = ($event) => modalCPTData.value.image_type = $event),
+								"onUpdate:modelValue": _cache[18] || (_cache[18] = ($event) => modalCPTData.value.image_type = $event),
 								id: "anwp-pg-input-cpt-image-type-value"
-							}, [..._cache[38] || (_cache[38] = [createBaseVNode("option", { value: "id" }, "image id", -1), createBaseVNode("option", { value: "url" }, "image url", -1)])], 512), [[vModelSelect, modalCPTData.value.image_type]])])
+							}, [..._cache[39] || (_cache[39] = [createBaseVNode("option", { value: "id" }, "image id", -1), createBaseVNode("option", { value: "url" }, "image url", -1)])], 512), [[vModelSelect, modalCPTData.value.image_type]])])
 						]),
 						_: 1
 					}, 512),
@@ -5871,7 +5895,7 @@
 						ref_key: "modalPostIconDeleteRef",
 						ref: modalPostIconDeleteRef
 					}, {
-						header: withCtx(() => [..._cache[40] || (_cache[40] = [createBaseVNode("h4", { class: "pg-modal__title" }, "Confirm Delete", -1)])]),
+						header: withCtx(() => [..._cache[41] || (_cache[41] = [createBaseVNode("h4", { class: "pg-modal__title" }, "Confirm Delete", -1)])]),
 						footer: withCtx(() => [createBaseVNode("button", {
 							type: "button",
 							class: "button button-secondary",
@@ -5881,7 +5905,7 @@
 							type: "button",
 							class: "button pg-btn-delete"
 						}, "Delete Icon Rule")]),
-						default: withCtx(() => [_cache[41] || (_cache[41] = createBaseVNode("div", { class: "pg-confirm" }, [
+						default: withCtx(() => [_cache[42] || (_cache[42] = createBaseVNode("div", { class: "pg-confirm" }, [
 							createBaseVNode("span", { class: "pg-confirm__icon" }, [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-trash" })])]),
 							createBaseVNode("p", { class: "pg-confirm__lead" }, "Are you sure?"),
 							createBaseVNode("p", { class: "pg-confirm__text" }, "Do you really want to delete this Icon Rule?")
@@ -5892,7 +5916,7 @@
 						ref_key: "modalCPTDeleteRef",
 						ref: modalCPTDeleteRef
 					}, {
-						header: withCtx(() => [..._cache[42] || (_cache[42] = [createBaseVNode("h4", { class: "pg-modal__title" }, "Confirm Delete", -1)])]),
+						header: withCtx(() => [..._cache[43] || (_cache[43] = [createBaseVNode("h4", { class: "pg-modal__title" }, "Confirm Delete", -1)])]),
 						footer: withCtx(() => [createBaseVNode("button", {
 							type: "button",
 							class: "button button-secondary",
@@ -5902,7 +5926,7 @@
 							type: "button",
 							class: "button pg-btn-delete"
 						}, "Delete CPT")]),
-						default: withCtx(() => [_cache[43] || (_cache[43] = createBaseVNode("div", { class: "pg-confirm" }, [
+						default: withCtx(() => [_cache[44] || (_cache[44] = createBaseVNode("div", { class: "pg-confirm" }, [
 							createBaseVNode("span", { class: "pg-confirm__icon" }, [createBaseVNode("svg", { class: "pg-ico" }, [createBaseVNode("use", { "xlink:href": "#icon-anwp-pg-trash" })])]),
 							createBaseVNode("p", { class: "pg-confirm__lead" }, "Are you sure?"),
 							createBaseVNode("p", { class: "pg-confirm__text" }, "Do you really want to delete this CPT?")
@@ -5913,7 +5937,7 @@
 				]);
 			};
 		}
-	}, [["__scopeId", "data-v-b6f33dab"]]);
+	}, [["__scopeId", "data-v-4875e9c4"]]);
 	// vuejs/admin/main.js
 	window.addEventListener("DOMContentLoaded", () => {
 		const el = document.getElementById("anwp-pg-app-settings");

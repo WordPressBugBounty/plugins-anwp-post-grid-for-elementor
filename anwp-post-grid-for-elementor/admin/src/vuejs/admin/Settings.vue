@@ -143,6 +143,22 @@
 			</div>
 		</div>
 
+		<!--/* AI Agent Tools */-->
+		<div class="pg-field" v-if="fields.ai_agent_tools">
+			<div class="pg-field__info">
+				<label class="pg-field__label">{{ fields.ai_agent_tools.label }}</label>
+				<p class="pg-field__desc" v-html="fields.ai_agent_tools.description"></p>
+			</div>
+			<div class="pg-field__control">
+				<BaseToggle
+					v-model="pg_options.ai_agent_tools"
+					:on-label="l10n.on"
+					:off-label="l10n.off"
+					:aria-label="fields.ai_agent_tools.label"
+				/>
+			</div>
+		</div>
+
 		<!--/* Save */-->
 		<div class="pg-actions">
 			<button class="button button-primary button-large" type="button" @click.prevent="saveOptions" :disabled="activeRequest">
@@ -335,6 +351,7 @@
 	// Convert stored 'yes'/'no' strings to booleans for the toggles.
 	pg_options.show_category_color = ( 'yes' === pg_options.show_category_color );
 	pg_options.link_open_new_tab   = ( 'yes' === pg_options.link_open_new_tab );
+	pg_options.ai_agent_tools      = ( 'yes' === pg_options.ai_agent_tools );
 
 	const activeRequest = ref( false );
 

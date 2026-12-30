@@ -60,6 +60,7 @@ class AnWP_Post_Grid_Elements {
 
 		// Add Plugin actions
 		add_filter( 'elementor/editor/localize_settings', [ $this, 'promote_premium_widgets' ] );
+		add_action( 'elementor/editor/before_enqueue_scripts', [ $this, 'enqueue_editor_promo' ] );
 
 		// Add premium prove at the end of all pages
 		add_action( 'anwp-pg-el/element/before_controls_end', [ $this, 'load_promo_tab' ] );
@@ -914,7 +915,7 @@ class AnWP_Post_Grid_Elements {
 			$tiles[] = [
 				'name'       => $row['slug'],
 				'title'      => $row['title'] . ' [anwp]', // [anwp] is the panel search keyword
-				'icon'       => $row['promo_icon'],
+				'icon'       => $row['promo_icon'] . ' anwp-pg-promo--' . $row['slug'], // admin/js/editor-promo.js finds the tile by this class
 				'categories' => '[ "anwp-pg", "anwp" ]',
 			];
 		}
@@ -943,6 +944,48 @@ class AnWP_Post_Grid_Elements {
 		$config['promotionWidgets'] = array_merge( $config['promotionWidgets'], $this->get_promotion_widgets() );
 
 		return $config;
+	}
+
+	/**
+	 * Texts and links of the card a locked Premium tile opens in the Elementor panel.
+	 *
+	 * @return array
+	 * @since 1.7.0
+	 */
+	public function get_editor_promo_data() {
+
+		$tiles = [];
+
+		foreach ( wp_list_filter( $this->get_widgets_registry(), [ 'pro' => true ] ) as $row ) {
+			$tiles[ $row['slug'] ] = [
+				'title'    => $row['title'],
+				'desc'     => $row['desc'],
+				'demo_url' => $row['demo_url'],
+			];
+		}
+
+		return [
+			'product'     => 'AnWP Post Grid Premium',
+			'demo_text'   => __( 'Live demo', 'anwp-post-grid' ),
+			'button_text' => __( 'Get Premium', 'anwp-post-grid' ),
+			'premium_url' => 'https://anwp.pro/anwp-post-grid-for-elementor-premium/?utm_source=plugin-admin&utm_medium=referral&utm_campaign=post-grid&utm_content=editor-tile',
+			'tiles'       => $tiles,
+		];
+	}
+
+	/**
+	 * Load the script that opens our own card on the locked Premium tiles.
+	 *
+	 * @since 1.7.0
+	 */
+	public function enqueue_editor_promo() {
+
+		if ( AnWP_Post_Grid::is_premium_active() ) {
+			return;
+		}
+
+		wp_enqueue_script( 'anwp-pg-editor-promo', AnWP_Post_Grid::url( 'admin/js/editor-promo.js' ), [], AnWP_Post_Grid::VERSION, true );
+		wp_add_inline_script( 'anwp-pg-editor-promo', 'window.anwpPgPromo = ' . wp_json_encode( $this->get_editor_promo_data() ) . ';', 'before' );
 	}
 
 	/**

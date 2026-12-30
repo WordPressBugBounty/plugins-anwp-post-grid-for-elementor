@@ -1,5 +1,11 @@
 == Changelog ==
 
+= 1.7.0 - 2026-12-30 =
+* added: AI agents like Angie and Claude Code can add Post Grid widgets to your Elementor pages and change their settings. Changes to a published page stay a draft until you publish them. Needs WordPress 6.9 or newer
+* added: new "AI Agent Tools" option in the plugin settings switches these tools off (they are on by default)
+* fixed: a click on a locked Premium widget in the Elementor panel opened an offer for Elementor Pro. It now shows what the widget does, with a link to its live demo
+* improved: the plugin's public stylesheet (about 100 KB) no longer loads on every wp-admin screen
+
 = 1.6.2 - 2026-12-23 =
 * important: if you use AnWP Post Grid Premium, update it to 1.3.2 too - it has the same fix
 * security: pagination - thanks to kta1kri (https://github.com/kta1kri) for the report

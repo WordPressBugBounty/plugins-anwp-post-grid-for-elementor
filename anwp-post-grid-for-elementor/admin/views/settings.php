@@ -23,6 +23,8 @@ $app_id = apply_filters( 'anwp-pg-el/settings/vue_app_id', 'anwp-pg-app-settings
 $settings_text = [
 	'yes'                => esc_html__( 'Yes', 'anwp-post-grid' ),
 	'no'                 => esc_html__( 'No', 'anwp-post-grid' ),
+	'on'                 => esc_html__( 'On', 'anwp-post-grid' ),
+	'off'                => esc_html__( 'Off', 'anwp-post-grid' ),
 	'show'               => esc_html__( 'Show', 'anwp-post-grid' ),
 	'hide'               => esc_html__( 'Hide', 'anwp-post-grid' ),
 	'nothing_to_update'  => esc_html__( 'Nothing to Update', 'anwp-post-grid' ),
@@ -44,6 +46,10 @@ $fields_data = [
 	'link_open_new_tab'      => [
 		'label'       => esc_html__( 'Open Link in New Tab', 'anwp-post-grid' ),
 		'description' => esc_html__( 'Open posts on click in a new tab. By default posts are opened in the same tab.', 'anwp-post-grid' ),
+	],
+	'ai_agent_tools'         => [
+		'label'       => esc_html__( 'AI Agent Tools', 'anwp-post-grid' ),
+		'description' => esc_html__( 'Let AI agents like Angie, Claude Code or Cursor add and edit Post Grid widgets on your Elementor pages. Changes to a published page stay a draft until you publish them. Needs WordPress 6.9 or newer.', 'anwp-post-grid' ),
 	],
 	'category_ordering'      => [
 		'label'       => esc_html__( 'Category Ordering', 'anwp-post-grid' ),
@@ -79,6 +85,7 @@ $plugin_options = wp_parse_args(
 	[
 		'show_category_color'    => 'no',
 		'link_open_new_tab'      => 'no',
+		'ai_agent_tools'         => 'yes',
 		'image_rendering'        => 'img',
 		'default_featured_image' => '',
 		'category_ordering'      => '',

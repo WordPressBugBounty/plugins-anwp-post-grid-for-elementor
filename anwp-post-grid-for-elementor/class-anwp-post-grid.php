@@ -47,7 +47,7 @@ final class AnWP_Post_Grid {
 	 * @var    string
 	 * @since  0.1.0
 	 */
-	const VERSION = '1.6.2';
+	const VERSION = '1.7.0';
 
 	/**
 	 * Version of the widget `selectors` output. Raise it only in a release that changes them:
@@ -265,7 +265,7 @@ final class AnWP_Post_Grid {
 		 * @since 0.1.0
 		 */
 		add_action( 'elementor/editor/after_enqueue_styles', [ $this, 'enqueue_styles' ] );
-		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue_styles' ] );
+		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue_admin_page_styles' ] );
 		add_action( 'wp_enqueue_scripts', [ $this, 'enqueue_styles' ], 9 );
 
 		add_action( 'elementor/frontend/after_enqueue_scripts', [ $this, 'public_enqueue_scripts' ] );
@@ -304,6 +304,13 @@ final class AnWP_Post_Grid {
 		 * @since 0.7.0
 		 */
 		add_action( 'admin_init', [ $this, 'activation_redirect' ] );
+
+		/**
+		 * Save the install date on sites that updated from an older version
+		 *
+		 * @since 1.7.0
+		 */
+		add_action( 'admin_init', [ $this, 'save_installed_at' ] );
 
 		/**
 		 * Welcome page styles + one-time "what's new" notice after an update
@@ -408,6 +415,9 @@ final class AnWP_Post_Grid {
 		// AnWP Multilingual support.
 		$this->multilingual = new AnWP_Post_Grid_Multilingual();
 
+		// Tools for AI agents.
+		new AnWP_Post_Grid_Abilities();
+
 		if ( is_admin() ) {
 			new AnWP_Post_Grid_Multilingual_Mention();
 		}
@@ -479,11 +489,10 @@ final class AnWP_Post_Grid {
 			'anwp-pg-scripts',
 			'anwpPostGridElementorData',
 			[
-				'premium_active' => self::is_premium_active() ? 'yes' : '',
-				'loader'         => self::url( 'public/img/loader.svg' ),
-				'request_error'  => __( 'Couldn\'t load posts. Please try again.', 'anwp-post-grid' ),
-				'rest_url'       => esc_url_raw( rest_url() ), // Public routes are nonce-less: a cached page's nonce expires and would 403 anonymous visitors.
-				'lang'           => $this->multilingual->get_language(), // Sent back with the REST calls; '' without AnWP Multilingual.
+				'loader'        => self::url( 'public/img/loader.svg' ),
+				'request_error' => __( 'Couldn\'t load posts. Please try again.', 'anwp-post-grid' ),
+				'rest_url'      => esc_url_raw( rest_url() ), // Public routes are nonce-less: a cached page's nonce expires and would 403 anonymous visitors.
+				'lang'          => $this->multilingual->get_language(), // Sent back with the REST calls; '' without AnWP Multilingual.
 			]
 		);
 	}
@@ -500,6 +509,19 @@ final class AnWP_Post_Grid {
 			wp_enqueue_style( 'anwp-pg-styles-rtl', self::url( 'public/css/styles-rtl.min.css' ), [], self::VERSION );
 		} else {
 			wp_enqueue_style( 'anwp-pg-styles', self::url( 'public/css/styles.min.css' ), [], self::VERSION );
+		}
+	}
+
+	/**
+	 * Load the public styles on our admin pages that use them. The Welcome page has its own.
+	 *
+	 * @param string $hook_suffix Current admin page. It starts with the translated menu title.
+	 *
+	 * @since 1.7.0
+	 */
+	public function enqueue_admin_page_styles( $hook_suffix ) {
+		if ( preg_match( '/_page_(anwp_pg_settings|anwp-post-grid-support|anwp-pg-tax-redirects)$/', $hook_suffix ) ) {
+			$this->enqueue_styles();
 		}
 	}
 
@@ -1012,6 +1034,20 @@ final class AnWP_Post_Grid {
 
 		// A fresh install lands on the Welcome page, so no "what's new" notice.
 		add_option( 'anwp_pg_welcome_version', self::VERSION, '', false );
+
+		$this->save_installed_at();
+	}
+
+	/**
+	 * Save the install date once (Unix timestamp, never leaves the site).
+	 * WordPress doesn't run the activation hook on updates, so older sites get it on the first admin request.
+	 *
+	 * @since 1.7.0
+	 */
+	public function save_installed_at() {
+		if ( ! wp_doing_ajax() && ! get_option( 'anwp_pg_installed_at' ) ) {
+			add_option( 'anwp_pg_installed_at', time(), '', false );
+		}
 	}
 
 	/**

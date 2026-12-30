@@ -52,25 +52,9 @@ window.anwpPostGridElementor = {};
 			} );
 
 			app.initLoadMore();
-			app.initPromotionTooltip();
 
 			app.$c.body.addClass( 'anwp-pg-ready' );
 
-		} );
-	};
-
-	app.initPromotionTooltip = function() {
-
-		if ( l10n.premium_active ) {
-			return false;
-		}
-
-		$( parent.document ).on( 'click', function( e ) {
-			var wrapper = $( e.target ).closest( '.elementor-element--promotion' );
-
-			if ( wrapper.length && wrapper.find( '.anwp-pg-pro-promotion-icon' ).length ) {
-				window.open( 'https://grid.anwp.pro/premium-demo/', '_blank' );
-			}
 		} );
 	};
 
