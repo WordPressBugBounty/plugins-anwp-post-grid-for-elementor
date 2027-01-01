@@ -5,7 +5,7 @@ Tags:              post grid, post slider, post carousel, posts grid, elementor
 Requires at least: 5.3
 Requires PHP:      7.4
 Tested up to:      7.2
-Stable tag:        1.7.0
+Stable tag:        1.8.0
 License:           GPLv2 or later
 License URI:       http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -44,6 +44,7 @@ https://www.youtube.com/watch?v=yOBSJGqJU7E
 * Columns, slides and card height per device, following your Elementor breakpoints (custom widths too). Columns and slides also take their own values on extra devices like Laptop or Tablet Extra.
 * Template system: override any layout from your theme.
 * AI agent tools: Angie, Claude Code and other AI agents can add the widgets to your Elementor pages and set them up. Changes to a published page stay a draft until you publish them (WordPress 6.9 or newer).
+* Light on your pages: the CSS, scripts and icons load only on pages with one of the widgets.
 * Works with most themes out of the box. RTL support.
 
 = AnWP Post Grid Premium =
@@ -103,6 +104,10 @@ No. The free version of Elementor is enough, for this plugin and for Premium.
 
 No. All the widgets are Elementor widgets, so you need Elementor installed and active. There are no Gutenberg blocks and no shortcodes.
 
+= Will it slow down my site? =
+
+Pages without a Post Grid widget load nothing from the plugin: no CSS, no scripts, no icons. A page with one of the free widgets loads one stylesheet (40 KB, 6 KB compressed) and one small script. The first images of the page load at once and the others when a visitor scrolls near them, which follows the "Optimized Image Loading" option in Elementor's settings.
+
 = Can I show related posts? =
 
 Yes. Choose "Related" in the widget's "Source" option, and the widget shows posts related to the one the visitor is reading.
@@ -137,7 +142,7 @@ Yes. Copy a file from `wp-content/plugins/anwp-post-grid-for-elementor/templates
 
 = Do I need this plugin to use Premium? =
 
-Yes. Premium adds widgets and features to AnWP Post Grid, so both need to be installed and active. Update them together: Premium 1.3.0 needs AnWP Post Grid 1.6.0 or newer, and wp-admin shows a notice if one of them is too old for the other.
+Yes. Premium adds widgets and features to AnWP Post Grid, so both need to be installed and active. Update them together: Premium 1.4.0 needs AnWP Post Grid 1.6.0 or newer, and wp-admin shows a notice if one of them is too old for the other.
 
 = How do I remove the space around the grid? =
 
@@ -163,6 +168,19 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 
 == Changelog ==
 
+= 1.8.0 - 2027-01-01 =
+* important: if you use AnWP Post Grid Premium, update it to 1.4.0 too. Next to an older Premium, the CSS and scripts still load on every page
+* improved: speed - CSS, scripts and icons load only on pages with one of the plugin's widgets, and the stylesheet is 40 KB instead of 101 KB
+* improved: speed - the first images of a page start loading right away, the others when the visitor scrolls near them (this follows Elementor's "Optimized Image Loading" setting)
+* improved: speed - far fewer database queries on grids with many posts, and faster page counting for pagination
+* improved: accessibility - screen readers hear "3 comments", "55 views" and "Updated on" instead of bare numbers and dates
+* improved: with AnWP Multilingual, the category, tag and post pickers show the language of each item
+* fixed: Simple Slider and Flex Slider - the arrows lost their style on sites with a theme copy of the slider template from before 1.6.0
+* fixed: Simple Slider - on right-to-left sites the arrows were on top of each other
+* fixed: a negative Posts Limit like -5 hid the pagination
+* note: if your own code uses the plugin's CSS classes outside its widgets, the filter anwp-pg-el/assets/load_everywhere loads the files on every page again
+* note: the plugin templates pagination.php, teaser/classic.php and teaser/teaser--a.php to teaser--f.php changed. Update your theme copies (yourtheme/anwp-post-grid/)
+
 = 1.7.0 - 2026-12-30 =
 * added: AI agents like Angie and Claude Code can add Post Grid widgets to your Elementor pages and change their settings. Changes to a published page stay a draft until you publish them. Needs WordPress 6.9 or newer
 * added: new "AI Agent Tools" option in the plugin settings switches these tools off (they are on by default)
@@ -172,11 +190,5 @@ These features load posts through the WordPress REST API, under the `anwp-pg/v1`
 = 1.6.2 - 2026-12-23 =
 * important: if you use AnWP Post Grid Premium, update it to 1.3.2 too - it has the same fix
 * security: pagination - thanks to kta1kri (https://github.com/kta1kri) for the report
-
-= 1.6.1 - 2026-12-19 =
-* added: support for our free plugin AnWP Multilingual - on a translated page the widgets show posts in the visitor's language, "load more" and pagination included, and the categories, tags and posts you picked switch to their translations
-* added: widget titles, button labels and other widget texts can be translated with AnWP Multilingual
-* fixed: pagination with a "Posts Offset" showed extra page numbers that opened empty pages (Premium grids too)
-* improved: the Welcome and Settings pages mention AnWP Multilingual - one click hides it for good
 
 Older versions: [full changelog](https://plugins.trac.wordpress.org/browser/anwp-post-grid-for-elementor/trunk/changelog.txt).

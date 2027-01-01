@@ -110,6 +110,34 @@ class AnWP_Post_Grid_Multilingual {
 	}
 
 	/**
+	 * Name of a post or term for the editor's pickers, with its language: "Yoga (DE)".
+	 * A picker lists every language, so the same name can appear twice.
+	 *
+	 * @param string $name Post title or term name.
+	 * @param int    $id   Post or term ID.
+	 * @param string $type 'post' or 'term'.
+	 *
+	 * @return string The plain name without AnWP Multilingual, on a site with one language, and for content shared by all languages.
+	 * @since 1.8.0
+	 */
+	public function add_language_to_name( $name, $id, $type ) {
+
+		if ( ! function_exists( 'polyglotter_languages' ) || count( polyglotter_languages( false ) ) < 2 ) {
+			return $name;
+		}
+
+		// get_language() is an internal AnWP Multilingual method: if it changes, show the plain name.
+		try {
+			$language = polyglotter()->relations->get_language( absint( $id ), $type );
+		} catch ( Throwable $e ) {
+			return $name;
+		}
+
+		// A language slug (Polyglotter_Languages::SLUG_PATTERN), not the "every language" mark.
+		return is_string( $language ) && preg_match( '/^[a-z]{2,3}(?:-[a-z0-9]{2,8})?$/', $language ) ? $name . ' (' . strtoupper( $language ) . ')' : $name;
+	}
+
+	/**
 	 * Let a public posts call without `lang` answer in the language of its page (Referer).
 	 *
 	 * Our own JS sends `lang`, which wins. This covers an older Premium script or a cached one.

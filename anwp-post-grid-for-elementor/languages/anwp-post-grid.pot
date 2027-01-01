@@ -31,75 +31,75 @@ msgstr ""
 msgid "Premium Version"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:453, anwp-post-grid-for-elementor/admin/views/welcome.php:287
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:459, anwp-post-grid-for-elementor/admin/views/welcome.php:287
 msgid "AnWP Post Grid"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:493
-msgid "Couldn't load posts. Please try again."
-msgstr ""
-
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:641
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:629
 msgid "<strong>AnWP Post Grid for Elementor</strong> doesn't work without <strong>Elementor Page Builder</strong> plugin."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:642
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:630
 msgid "Please activate Elementor to continue."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:642
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:630
 msgid "Please install Elementor to continue."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:648
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:636
 msgid "Install Elementor"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:646
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:634
 msgid "Activate Elementor"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:694
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:682
 msgctxt "admin page title"
 msgid "AnWP Post Grid"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:695, anwp-post-grid-for-elementor/class-anwp-post-grid.php:989, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-settings.php:243
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:683, anwp-post-grid-for-elementor/class-anwp-post-grid.php:977, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-settings.php:243
 msgctxt "admin menu title"
 msgid "AnWP Post Grid"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:711, anwp-post-grid-for-elementor/class-anwp-post-grid.php:712
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:699, anwp-post-grid-for-elementor/class-anwp-post-grid.php:700
 msgid "Welcome"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:719, anwp-post-grid-for-elementor/class-anwp-post-grid.php:720
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:707, anwp-post-grid-for-elementor/class-anwp-post-grid.php:708
 msgid "Support"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:728
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:716
 msgid "Go Premium"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:735, anwp-post-grid-for-elementor/class-anwp-post-grid.php:736, anwp-post-grid-for-elementor/admin/views/welcome.php:151
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:723, anwp-post-grid-for-elementor/class-anwp-post-grid.php:724, anwp-post-grid-for-elementor/admin/views/welcome.php:151
 msgid "Settings"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:766, anwp-post-grid-for-elementor/class-anwp-post-grid.php:961, anwp-post-grid-for-elementor/class-anwp-post-grid.php:976, anwp-post-grid-for-elementor/admin/views/settings.php:17, anwp-post-grid-for-elementor/admin/views/support.php:17
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:754, anwp-post-grid-for-elementor/class-anwp-post-grid.php:949, anwp-post-grid-for-elementor/class-anwp-post-grid.php:964, anwp-post-grid-for-elementor/admin/views/settings.php:17, anwp-post-grid-for-elementor/admin/views/support.php:17
 msgid "You do not have sufficient permissions to access this page."
 msgstr ""
 
 #. translators: %s: plugin version
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:921
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:909
 msgid "AnWP Post Grid %s"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:925
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:913
 msgid "See what's new"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:927, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-multilingual-mention.php:227
+#: anwp-post-grid-for-elementor/class-anwp-post-grid.php:915, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-multilingual-mention.php:227
 msgid "Dismiss"
+msgstr ""
+
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-assets.php:181
+msgid "Couldn't load posts. Please try again."
 msgstr ""
 
 #: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-control-id-selector.php:134
@@ -126,479 +126,479 @@ msgstr ""
 msgid "Insert"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:49, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:801
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:69, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:801
 msgid "Classic Blog"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:141, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:138, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:151, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:147, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:122, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:141, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:142, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:151
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:158, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:157, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:142, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:162, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:161
 msgid "Post Icon"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:149, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:146, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:159, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:155, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:130, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:149, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:150, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:159
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:169, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:166, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:169, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:165, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:150, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:169, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:170, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:169
 msgid "Show Post Icon"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:151, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:222, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:235, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:262, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:274, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:286, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:512, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:563, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:629, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:711, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:148, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:233, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:252, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:279, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:291, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:303, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:617, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:705, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:771, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:853, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:218, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:237, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:264, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:276, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:288, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:595, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:659, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:753, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:778, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:930, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:157, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:234, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:261, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:273, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:445, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:458, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:471, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:621, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:132, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:230, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:257, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:269, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:151, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:257, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:284, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:296, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:500, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:582, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:152, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:279, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:306, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:318, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:523, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:605, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:240, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:267, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:279, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:488, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:501, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:665, anwp-post-grid-for-elementor/admin/views/settings.php:24
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:171, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:242, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:255, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:282, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:294, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:306, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:532, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:583, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:649, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:731, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:168, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:253, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:272, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:299, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:311, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:323, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:637, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:725, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:791, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:873, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:171, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:228, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:247, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:274, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:286, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:298, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:605, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:669, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:763, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:788, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:940, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:167, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:244, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:271, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:283, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:455, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:468, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:481, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:631, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:152, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:250, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:277, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:289, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:171, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:277, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:304, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:316, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:520, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:602, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:172, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:299, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:326, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:338, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:543, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:625, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:171, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:250, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:277, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:289, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:498, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:511, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:675, anwp-post-grid-for-elementor/admin/views/settings.php:24
 msgid "Yes"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:152, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:223, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:236, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:263, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:275, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:287, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:513, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:564, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:630, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:712, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:149, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:234, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:253, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:280, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:292, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:304, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:618, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:706, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:772, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:854, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:162, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:219, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:238, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:265, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:277, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:289, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:596, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:660, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:754, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:779, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:931, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:158, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:235, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:262, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:274, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:446, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:459, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:472, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:622, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:133, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:231, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:258, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:270, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:152, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:258, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:285, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:297, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:501, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:583, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:153, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:280, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:307, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:319, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:524, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:606, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:162, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:241, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:268, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:280, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:489, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:502, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:666, anwp-post-grid-for-elementor/admin/views/settings.php:25
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:172, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:243, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:256, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:283, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:295, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:307, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:533, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:584, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:650, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:732, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:169, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:254, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:273, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:300, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:312, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:324, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:638, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:726, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:792, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:874, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:172, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:229, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:248, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:275, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:287, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:299, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:606, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:670, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:764, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:789, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:941, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:168, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:245, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:272, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:284, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:456, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:469, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:482, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:632, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:153, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:251, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:278, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:290, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:172, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:278, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:305, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:317, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:521, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:603, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:173, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:300, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:327, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:339, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:544, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:626, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:172, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:251, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:278, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:290, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:499, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:512, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:676, anwp-post-grid-for-elementor/admin/views/settings.php:25
 msgid "No"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:158, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:171, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:167, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:142, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:162, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:171
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:178, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:177, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:162, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:182, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:181
 msgid "Icon Size"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:164, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:174, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:170, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:145, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:164, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:165, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:174
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:184, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:184, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:180, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:165, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:184, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:185, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:184
 msgid "16 px"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:165, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:162, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:175, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:171, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:146, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:165, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:166, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:175
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:185, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:182, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:185, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:166, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:185, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:186, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:185
 msgid "24 px"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:166, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:163, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:176, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:172, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:147, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:166, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:167, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:176
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:186, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:183, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:186, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:182, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:167, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:186, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:187, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:186
 msgid "36 px"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:176, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:173, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:186, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:182, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:157, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:176, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:177, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:186
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:196, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:193, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:196, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:192, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:177, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:196, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:197, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:196
 msgid "Icon Position"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:179, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:176, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:189, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:185, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:160, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:179, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:180, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:189
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:199, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:196, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:199, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:195, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:180, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:199, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:200, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:199
 msgid "top right"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:180, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:177, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:475, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:652, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:190, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:453, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:630, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:186, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:161, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:180, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:190
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:200, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:197, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:495, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:672, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:200, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:463, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:640, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:196, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:200, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:201, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:200
 msgid "center"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:178, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:191, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:187, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:162, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:182, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:183, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:192
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:201, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:198, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:201, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:197, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:182, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:202, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:203, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:202
 msgid "bottom right"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:198, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:195, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:208, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:203, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:179, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:199, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:199, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:209
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:218, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:215, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:218, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:213, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:199, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:219, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:219, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:219
 msgid "Styles and Layout"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:206
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:226
 msgid "Post Image Width"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:219
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:239
 msgid "Alternate Image Side"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:220
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:240
 msgid "Every second post shows its image on the other side, and images fill their column. Phones keep the image on top. Pick a larger Image Resolution if images look soft."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:233, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:250, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:235, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:232, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:228, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:255, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:277, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:238
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:253, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:270, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:245, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:242, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:248, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:275, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:297, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:248
 msgid "Show Category"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:245, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:262, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:247, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:244, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:240, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:267, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:289, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:250
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:265, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:282, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:257, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:254, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:260, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:287, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:309, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:260
 msgid "Category Limit"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:260, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:277, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:262, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:259, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:255, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:282, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:304, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:265
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:280, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:297, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:272, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:269, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:275, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:302, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:324, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:275
 msgid "Show Post Date"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:272, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:289, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:274, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:271, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:267, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:294, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:316, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:277
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:292, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:309, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:284, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:281, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:287, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:314, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:336, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:287
 msgid "Show Comments & Views"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:284, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:301, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:286
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:304, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:321, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:296
 msgid "Show Author"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:303, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:351, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:336, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:321, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:317, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:366, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:327
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:323, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:371, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:346, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:331, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:337, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:386, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:337
 msgid "Image Size"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:320, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:368, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:353, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:338, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:334, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:414, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:383, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:344
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:340, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:388, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:363, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:348, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:354, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:434, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:403, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:354
 msgid "Border Radius"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:342, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:390, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:375, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:360, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:356, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:436, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:405, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:366
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:362, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:410, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:385, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:370, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:376, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:456, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:425, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:376
 msgid "Border"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:357, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:405, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:390, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:375, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:371, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:420, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:381
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:377, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:425, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:400, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:385, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:391, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:440, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:391
 msgid "Category Background Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:370, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:418, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:403, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:388, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:384, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:433, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:394
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:390, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:438, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:413, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:398, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:404, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:453, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:404
 msgid "Category Text Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:383, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:488, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:466, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:245, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:269
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:403, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:508, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:476, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:245, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:269
 msgid "Post Title"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:393, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:423, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:523, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:498, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:528, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:628, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:476, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:506, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:606
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:413, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:443, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:543, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:518, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:548, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:648, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:486, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:516, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:616
 msgid "Typography"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:401, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:506, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:484, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-settings.php:288
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:421, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:526, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:494, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-settings.php:288
 msgid "Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:413, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:518, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:496
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:433, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:538, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:506
 msgid "Post Meta"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:431, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:536, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:514
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:451, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:556, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:524
 msgid "Vertical Margin"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:451, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:556, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:534
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:471, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:576, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:544
 msgid "Background Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:463, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:531, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:568, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:636, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:546, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:614
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:483, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:551, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:588, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:656, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:556, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:624
 msgid "Text Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:476, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:581, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:559
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:496, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:601, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:569
 msgid "Post Excerpt"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:485, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:590, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:568
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:505, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:610, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:578
 msgid "Number of Words"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:496, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:601, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:579
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:516, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:621, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:589
 msgid "Excerpt Source"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:498, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:603, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:581
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:518, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:623, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:591
 msgid "Use \"Post Content\" when you want to increase number of words or allow HTML"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:500, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:605, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:583
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:520, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:625, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:593
 msgid "Default (excerpt)"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:501, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:606, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:584
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:521, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:626, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:594
 msgid "Post Content"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:510, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:615, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:593
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:530, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:635, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:603
 msgid "Allow HTML"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:553, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:695, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:649, anwp-post-grid-for-elementor/templates/teaser/teaser--d.php:214
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:573, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:715, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:659, anwp-post-grid-for-elementor/templates/teaser/teaser--d.php:214
 msgid "Read More"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:561, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:703, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:657
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:581, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:723, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:667
 msgid "Show \"Read More\" button"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:573, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:715, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:669
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:593, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:735, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:679
 msgid "\"Read more\" alternative text"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:583, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:725, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:679
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:603, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:745, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:689
 msgid "\"Read more\" custom classes"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:608, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:750, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:479, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:502
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:628, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:770, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:499, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:522
 msgid "Load More"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:617, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:759, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:488, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:511
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:637, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:779, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:508, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:531
 msgid "\"Load more\" button is not available if \"Posts to Show\" option is set to \"custom\""
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:627, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:769, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:498, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:521
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:647, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:789, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:518, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:541
 msgid "Show \"Load More\" button"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:642, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:784, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:513, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:536
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:662, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:804, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:533, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:556
 msgid "Number of Posts per Load"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:657, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:799, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:528, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:551
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:677, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:819, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:548, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:571
 msgid "\"Load more\" button alternative text"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:670, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:812, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:541, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:564
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:690, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:832, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:561, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:584
 msgid "\"Load more\" button custom classes"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:690, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:832, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:561, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:584
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:710, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:852, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:581, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:604
 msgid "Pagination"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:699, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:841, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:570, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:593
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:719, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:861, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:590, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:613
 msgid "Pagination is not available if \"Load More\" option is active"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:709, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:851, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:580, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:603
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:729, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:871, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:600, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:623
 msgid "Show Pagination"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:725, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:867, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:596, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:619
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-blog.php:745, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:887, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:616, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:639
 msgid "Posts per page are equal to \"Posts Limit\" option from \"Query\" section"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:48, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:791
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:68, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:791
 msgid "Classic Grid"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:203, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:227, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:228
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:223, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:247, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:248
 msgid "Number of Columns"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:231, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:216
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:251, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:226
 msgid "Show Excerpt"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:320
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:340
 msgid "Post Card Image Height (px)"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:438, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:416, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:360
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:458, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:426, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:380
 msgid "Post Card Background Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:451, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:429, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:373
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:471, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:439, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:393
 msgid "Post Card Background Color on Hover"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:471, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:449
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:491, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:459
 msgid "Title and Meta Text Align"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:474, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:651, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:452, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:629
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:494, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:671, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:462, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:639
 msgid "default"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:648, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:626
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:668, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:636
 msgid "Text Align"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:671, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:429, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:393, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:453
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:691, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:449, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:413, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:473
 msgid "Card Hover Effect"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:675, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:433, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:397, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:457
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:695, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:453, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:417, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:477
 msgid "Darken & Scale (default)"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:676, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:434, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:398, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:458
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-grid.php:696, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:454, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:418, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:478
 msgid "Darken"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:50, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:831
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:60, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:831
 msgid "Classic Slider"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:305, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:290, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:286, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:335, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:296
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:315, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:300, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:306, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:355, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:306
 msgid "Post Card Height (px)"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:704, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:433, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:439
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:714, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:443, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:449
 msgid "Slider Options"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:712, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:447
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:722, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:457
 msgid "Slides to Show"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:730, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:465
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:740, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:475
 msgid "Slides to Scroll"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:731, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:466
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:741, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:476
 msgid "Set how many slides are scrolled per swipe."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:749, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:441, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:497
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:759, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:451, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:507
 msgid "Autoplay"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:762, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:480, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:510
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:772, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:490, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:520
 msgid "Autoplay Speed (ms)"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:774, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:467, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:484
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:784, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:477, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:494
 msgid "Continuous loop mode"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:787, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:492, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:522
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:797, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:502, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:532
 msgid "Distance between slides in px"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:803, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:508, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:538
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:813, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:518, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:548
 msgid "Direction"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:807, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:512, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:542
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:817, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:522, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:552
 msgid "Left"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:808, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:513, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:543
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:818, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:523, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:553
 msgid "Right"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:816, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:551
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:826, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:561
 msgid "Effect"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:820, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:555
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:830, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:565
 msgid "Slide"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:821, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:556, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2382
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:831, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:566, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2670
 msgid "Fade"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:823, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:558
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:833, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:568
 msgid "Fade effect works when \"Slides to Show\" is 1"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:830, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:521, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:565
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:840, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:531, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:575
 msgid "Navigation"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:834, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:525, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:569
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:844, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:535, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:579
 msgid "Arrows and Dots"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:835, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:526, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:570
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:845, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:536, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:580
 msgid "Arrows"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:836, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:527, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:571
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:846, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:537, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:581
 msgid "Dots"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:837, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:528, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:213, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:262, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:572, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2349, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2380
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:847, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:538, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:233, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:282, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:582, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2637, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2668
 msgid "None"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:845, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:536, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:580
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:855, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:546, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:590
 msgid "Arrows Position"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:849, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:881, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:540, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:572, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:584, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:616
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:859, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:891, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:550, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:582, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:594, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:626
 msgid "Inside"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:850, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:880, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:541, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:571, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:585, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:615
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:860, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:890, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:551, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:581, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:595, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:625
 msgid "Outside"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:862, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:553, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:597
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:872, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:563, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:607
 msgid "Arrows Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:876, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:567, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:611
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:886, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:577, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:621
 msgid "Dots Position"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:893, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:584, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:628
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:903, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:594, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:638
 msgid "Dots Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:907, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:598, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:642
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:917, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:608, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:652
 msgid "Dots Size"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:927, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:618, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:662
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:937, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:628, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:672
 msgid "Enable Mutation Observer"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:929, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:620, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:664
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-classic-slider.php:939, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:630, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:674
 msgid "Use it to fix slider rendering in hidden areas on initialization (e.g.: tabs)"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:57, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:841
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:67, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:841
 msgid "Flex Slider"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:211, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:187, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:207, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:207, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:217
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:221, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:207, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:227, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:227, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:227
 msgid "Post Card Style"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:215, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:191, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:211, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:221, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2188
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:225, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:211, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:231, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:231, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2476
 msgid "Style A"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:216, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:192, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:212, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:222, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2189
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:226, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:212, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:232, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:232, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2477
 msgid "Style B"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:217, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:193, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:213, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:223, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2190
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:227, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:213, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:233, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:233, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2478
 msgid "Style C"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:409, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:405, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:452, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:475, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:415
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:419, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:425, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:472, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:495, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:425
 msgid "Post Title Typography"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:418, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:414, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:461, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:484, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:424
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:428, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:434, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:481, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:504, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:434
 msgid "Post Meta Typography"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:454
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-flex-slider.php:464
 msgid "Free mode"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:48, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:811
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:68, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:811
 msgid "Hero Block"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:208, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:256
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:228, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:276
 msgid "Grid Gutter"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:212, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:261
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-hero-block.php:232, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:281
 msgid "Thin"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:49, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:781
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:69, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:781
 msgid "Light Grid"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:181, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:182, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:191
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:201, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:202, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:201
 msgid "top left"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:211, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2192
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:231, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2480
 msgid "Style E"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:212, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2193
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:232, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2481
 msgid "Style F"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:313
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:333
 msgid "Category Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:326
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:346
 msgid "Post Title Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:339
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-light-grid.php:359
 msgid "Post Meta Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:50, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:771
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:70, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:771
 msgid "Simple Grid"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:260
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-grid.php:280
 msgid "Thick"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:50, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:821
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-element-simple-slider.php:60, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:821
 msgid "Simple Slider"
 msgstr ""
 
@@ -826,7 +826,7 @@ msgstr ""
 msgid "Sorted by Title (Z-A)"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1033, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1073, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1995
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1033, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1073, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2283
 msgid "Most commented"
 msgstr ""
 
@@ -846,11 +846,11 @@ msgstr ""
 msgid "Related"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1071, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1993
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1071, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2281
 msgid "Latest"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1072, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1994
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1072, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2282
 msgid "Oldest"
 msgstr ""
 
@@ -862,204 +862,221 @@ msgstr ""
 msgid "Standard"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1654
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1910
+msgctxt "post date"
+msgid "Updated on"
+msgstr ""
+
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1914
 msgctxt "post date"
 msgid "Posted on"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1809
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1928
+msgid "comment"
+msgid_plural "comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1942
+msgid "view"
+msgid_plural "views"
+msgstr[0] ""
+msgstr[1] ""
+
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2097
 msgid "Query"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1817
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2105
 msgid "Source"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1828
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2116
 msgid "Posts to Show"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1850
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2138
 msgid "Selected Posts"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1852, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2023
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2140, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2311
 msgid "Comma-separated Post IDs. Click on magnifying glass to open search panel."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1865
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2153
 msgid "Filter by Category"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1867, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2039
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2155, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2327
 msgid "Comma-separated Category IDs. Click on magnifying glass to open search panel."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1880
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2168
 msgid "Filter by Tag"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1882
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2170
 msgid "Comma-separated Tag IDs. Click on magnifying glass to open search panel."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1895
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2183
 msgid "Filter by Post Format"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1911
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2199
 msgid "Filter by Author"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1914, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2054
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2202, anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2342
 msgid "Comma-separated User IDs. Click on magnifying glass to open search panel."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1943
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2231
 msgid "Posts Limit"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1945
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2233
 msgid "Set post limit. Use \"-1\" to show all."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1978
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2266
 msgid "Set fallback of what to show if relevant results are less than 5."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1989
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2277
 msgid "Fallback Options"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:1992
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2280
 msgid "hide widget"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2021
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2309
 msgid "Exclude Posts"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2036
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2324
 msgid "Exclude by Category"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2051
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2339
 msgid "Exclude by Author"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2077
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2365
 msgid "Posts Offset"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2078
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2366
 msgid "number of post to pass over"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2105
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2393
 msgid "Published in Last days"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2120
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2408
 msgid "Show Related posts"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2123
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2411
 msgid "with the same category"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2124
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2412
 msgid "with the same tag"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2125
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2413
 msgid "from the same author"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2138
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2426
 msgid "Related posts order"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2168
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2456
 msgid "Widget Header"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2176
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2464
 msgid "Title"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2178
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2466
 msgid "Enter your title"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2185
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2473
 msgid "Header Style"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2191
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2479
 msgid "Style D"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2194
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2482
 msgid "Style G"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2204
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2492
 msgid "Header Text HTML Tag"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2224
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2512
 msgid "Header Text Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2235
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2523
 msgid "Header Icon"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2254
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2542
 msgid "Secondary Color"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2268
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2556
 msgid "Bottom Margin"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2291
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2579
 msgid "Secondary Line Size"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2344
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2632
 msgid "Dim Other Cards on Hover"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2345
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2633
 msgid "Hovering a card, or reaching it with the keyboard, fades the other cards. Touch screens are not affected."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2350
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2638
 msgid "Grayscale"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2351
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2639
 msgid "Opacity"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2352
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2640
 msgid "Blur"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2375
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2663
 msgid "Card Entrance Animation"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2376
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2664
 msgid "Cards animate in as they scroll into view, and so does each new batch from Load More or pagination. Cards already on screen when the page opens show at once. Visitors who turn off motion in their system settings see no animation. Plays on the published page, not in the editor preview."
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2381
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2669
 msgid "Fade Up"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2383
+#: anwp-post-grid-for-elementor/includes/class-anwp-post-grid-elements.php:2671
 msgid "Scale"
 msgstr ""
 
@@ -1123,7 +1140,7 @@ msgstr ""
 msgid "Next"
 msgstr ""
 
-#: anwp-post-grid-for-elementor/templates/pagination.php:35
+#: anwp-post-grid-for-elementor/templates/pagination.php:40
 msgid "Posts navigation"
 msgstr ""
 

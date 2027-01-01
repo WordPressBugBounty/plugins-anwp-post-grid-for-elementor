@@ -10,7 +10,7 @@
  * @package          AnWP_Post_Grid/Templates
  * @since            0.6.4
  *
- * @version          1.6.0
+ * @version          1.8.0
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -27,6 +27,11 @@ $data = (object) wp_parse_args(
 		'limit'           => 3,
 	]
 );
+
+// WP_Query drops the minus sign of a limit below -1 (typed by hand) and shows that many posts. Page by the same number.
+if ( (int) $data->limit < -1 ) {
+	$data->limit = absint( $data->limit );
+}
 
 if ( 'yes' !== $data->show_pagination || ! absint( $data->total_posts ) || (int) $data->limit < 1 || $data->total_posts <= $data->limit || $data->show_load_more ) {
 	return;

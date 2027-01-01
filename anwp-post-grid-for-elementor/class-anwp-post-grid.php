@@ -32,6 +32,7 @@ spl_autoload_register( 'anwp_post_grid_autoload_classes' );
 /**
  * Main initiation class.
  *
+ * @property-read AnWP_Post_Grid_Assets   $assets
  * @property-read AnWP_Post_Grid_Elements $elements
  * @property-read AnWP_Post_Grid_Settings $settings
  * @property-read AnWP_Post_Grid_Template $template
@@ -47,16 +48,17 @@ final class AnWP_Post_Grid {
 	 * @var    string
 	 * @since  0.1.0
 	 */
-	const VERSION = '1.7.0';
+	const VERSION = '1.8.0';
 
 	/**
-	 * Version of the widget `selectors` output. Raise it only in a release that changes them:
+	 * Version of the widget `selectors` output and of the style handles the widgets name (Elementor saves both per page).
+	 * Raise it only in a release that changes them:
 	 * a change clears Elementor's generated CSS on every site once (maybe_clear_elementor_css()).
 	 *
 	 * @var    string
 	 * @since  1.4.0
 	 */
-	const CSS_VERSION = '1.4.0';
+	const CSS_VERSION = '1.8.0';
 
 	/**
 	 * URL of plugin directory.
@@ -136,6 +138,14 @@ final class AnWP_Post_Grid {
 	 * @var AnWP_Post_Grid_Multilingual
 	 */
 	protected $multilingual;
+
+	/**
+	 * Instance of AnWP_Post_Grid_Assets
+	 *
+	 * @since 1.8.0
+	 * @var AnWP_Post_Grid_Assets
+	 */
+	protected $assets;
 
 	/**
 	 * Creates or returns an instance of this class.
@@ -260,22 +270,12 @@ final class AnWP_Post_Grid {
 		add_action( 'elementor/elements/categories_registered', [ $this, 'add_elementor_category' ] );
 
 		/**
-		 * Enqueue Styles
+		 * Enqueue Styles. The front end is in AnWP_Post_Grid_Assets.
 		 *
 		 * @since 0.1.0
 		 */
-		add_action( 'elementor/editor/after_enqueue_styles', [ $this, 'enqueue_styles' ] );
+		add_action( 'elementor/editor/after_enqueue_styles', [ $this, 'enqueue_editor_styles' ] );
 		add_action( 'admin_enqueue_scripts', [ $this, 'enqueue_admin_page_styles' ] );
-		add_action( 'wp_enqueue_scripts', [ $this, 'enqueue_styles' ], 9 );
-
-		add_action( 'elementor/frontend/after_enqueue_scripts', [ $this, 'public_enqueue_scripts' ] );
-
-		/**
-		 * Add svg icons to the public side
-		 *
-		 * @since 0.1.0
-		 */
-		add_action( 'wp_footer', [ $this, 'include_public_svg_icons' ], 99 );
 
 		/**
 		 * Add svg icons to the admin footer
@@ -381,6 +381,11 @@ final class AnWP_Post_Grid {
 
 		$versions = self::CSS_VERSION . '|' . ( defined( 'ANWP_POST_GRID_PREMIUM_CSS_VERSION' ) ? ANWP_POST_GRID_PREMIUM_CSS_VERSION : '' );
 
+		// Premium without a licence adds no styles to the core grids. Elementor saved the lists that way, so a new licence needs new ones.
+		if ( self::is_premium_active() && ! has_filter( 'anwp-pg-el/assets/widget_styles' ) ) {
+			$versions .= '-off';
+		}
+
 		if ( get_option( 'anwp_pg_elementor_css_version' ) === $versions ) {
 			return;
 		}
@@ -406,6 +411,7 @@ final class AnWP_Post_Grid {
 		$this->settings = new AnWP_Post_Grid_Settings( $this );
 
 		// Others
+		$this->assets   = new AnWP_Post_Grid_Assets( $this );
 		$this->template = new AnWP_Post_Grid_Template( $this );
 		$this->elements = new AnWP_Post_Grid_Elements( $this );
 
@@ -473,43 +479,23 @@ final class AnWP_Post_Grid {
 	}
 
 	/**
-	 * Load public scripts and styles
-	 *
-	 * @since 0.5.2
-	 */
-	public function public_enqueue_scripts() {
-		/*
-		|--------------------------------------------------------------------------
-		| Plugin Scripts
-		|--------------------------------------------------------------------------
-		*/
-		wp_enqueue_script( 'anwp-pg-scripts', self::url( 'public/js/plugin.min.js' ), [ 'jquery', 'elementor-frontend' ], self::VERSION, true );
-
-		wp_localize_script(
-			'anwp-pg-scripts',
-			'anwpPostGridElementorData',
-			[
-				'loader'        => self::url( 'public/img/loader.svg' ),
-				'request_error' => __( 'Couldn\'t load posts. Please try again.', 'anwp-post-grid' ),
-				'rest_url'      => esc_url_raw( rest_url() ), // Public routes are nonce-less: a cached page's nonce expires and would 403 anonymous visitors.
-				'lang'          => $this->multilingual->get_language(), // Sent back with the REST calls; '' without AnWP Multilingual.
-			]
-		);
-	}
-
-	/**
-	 * Load admin scripts and styles
+	 * Load the public styles in the Elementor editor and on our admin pages
 	 *
 	 * @since 0.1.0
 	 */
 	public function enqueue_styles() {
+		$this->assets->register(); // Again: Elementor empties the list of registered styles in the editor.
+		wp_enqueue_style( 'anwp-pg-styles' );
+	}
 
-		// Load styles
-		if ( is_rtl() ) {
-			wp_enqueue_style( 'anwp-pg-styles-rtl', self::url( 'public/css/styles-rtl.min.css' ), [], self::VERSION );
-		} else {
-			wp_enqueue_style( 'anwp-pg-styles', self::url( 'public/css/styles.min.css' ), [], self::VERSION );
-		}
+	/**
+	 * Load the styles of the Elementor panel
+	 *
+	 * @since 1.8.0
+	 */
+	public function enqueue_editor_styles() {
+		$this->enqueue_styles();
+		$this->assets->enqueue_editor_style();
 	}
 
 	/**
@@ -542,9 +528,11 @@ final class AnWP_Post_Grid {
 			case 'basename':
 			case 'url':
 			case 'path':
+			case 'assets':
 			case 'template':
 			case 'elements':
 			case 'settings':
+			case 'multilingual':
 				return $this->$field;
 			default:
 				throw new Exception( 'Invalid ' . __CLASS__ . ' property: ' . $field );

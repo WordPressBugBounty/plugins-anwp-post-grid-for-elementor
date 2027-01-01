@@ -161,7 +161,7 @@ class AnWP_Post_Grid_Elements {
 		foreach ( $all_terms as $term_obj ) {
 			$output_data[] = (object) [
 				'id'   => $term_obj->term_id,
-				'name' => $term_obj->name,
+				'name' => anwp_post_grid()->multilingual->add_language_to_name( $term_obj->name, $term_obj->term_id, 'term' ),
 			];
 		}
 
@@ -229,7 +229,7 @@ class AnWP_Post_Grid_Elements {
 		foreach ( get_posts( $query_args ) as $post_obj ) {
 			$output_data[] = (object) [
 				'id'        => $post_obj->ID,
-				'name'      => $post_obj->post_title,
+				'name'      => anwp_post_grid()->multilingual->add_language_to_name( $post_obj->post_title, $post_obj->ID, 'post' ),
 				'published' => $post_obj->post_date,
 			];
 		}
@@ -306,7 +306,7 @@ class AnWP_Post_Grid_Elements {
 		foreach ( $all_terms as $term_obj ) {
 			$output_data[] = (object) [
 				'id'   => $term_obj->term_id,
-				'name' => $term_obj->name,
+				'name' => anwp_post_grid()->multilingual->add_language_to_name( $term_obj->name, $term_obj->term_id, 'term' ),
 			];
 		}
 
@@ -464,7 +464,7 @@ class AnWP_Post_Grid_Elements {
 		foreach ( $results as $term_obj ) {
 			$output[] = [
 				'id'   => $term_obj->term_id,
-				'name' => $term_obj->name,
+				'name' => anwp_post_grid()->multilingual->add_language_to_name( $term_obj->name, $term_obj->term_id, 'term' ),
 			];
 		}
 
@@ -501,7 +501,7 @@ class AnWP_Post_Grid_Elements {
 		foreach ( $results as $term_obj ) {
 			$output[] = [
 				'id'   => $term_obj->term_id,
-				'name' => $term_obj->name,
+				'name' => anwp_post_grid()->multilingual->add_language_to_name( $term_obj->name, $term_obj->term_id, 'term' ),
 			];
 		}
 
@@ -535,7 +535,7 @@ class AnWP_Post_Grid_Elements {
 		foreach ( $results as $post_obj ) {
 			$output[] = [
 				'id'   => $post_obj->ID,
-				'name' => $post_obj->post_title,
+				'name' => anwp_post_grid()->multilingual->add_language_to_name( $post_obj->post_title, $post_obj->ID, 'post' ),
 			];
 		}
 
@@ -1156,6 +1156,167 @@ class AnWP_Post_Grid_Elements {
 	 */
 	public function get_grid_posts( $options, $output = '' ) {
 
+		$args = $this->get_grid_posts_args( $options, $output );
+
+		if ( null === $args ) {
+			return [];
+		}
+
+		$posts = get_posts( $args );
+
+		if ( 'ids' === $output ) {
+			// The ids query runs with numberposts -1, and WP_Query drops "offset" without a limit, so skip the offset posts here (PG-BUG-038).
+			return empty( $args['offset'] ) ? $posts : array_slice( $posts, absint( $args['offset'] ) );
+		}
+
+		// SECURITY: the "Post Content" excerpt source trims raw post_content, which skips the password check
+		// get_the_excerpt() does. Blank it here so every layout, theme template copy and REST route is covered.
+		// get_post() hands out a fresh WP_Post per call, so the object cache and the page's own post are untouched.
+		foreach ( $posts as $post ) {
+			if ( $post instanceof WP_Post && post_password_required( $post ) ) {
+				$post->post_content = '';
+			}
+		}
+
+		$this->prime_grid_posts( $posts, (object) $options );
+
+		return $posts;
+	}
+
+	/**
+	 * Load the images and authors of all cards at once. WordPress does it only in the main loop,
+	 * so each card would ask the database for its own: 2 queries per image and 2 per author.
+	 *
+	 * @param array  $posts
+	 * @param object $options Same as in get_grid_posts(). "with_images" false = the widget shows no images.
+	 *
+	 * @since 1.8.0
+	 */
+	private function prime_grid_posts( $posts, $options ) {
+
+		$posts = array_filter(
+			$posts,
+			function ( $post ) {
+				return $post instanceof WP_Post;
+			}
+		);
+
+		if ( $options->with_images ?? true ) {
+			$image_ids = array_filter( array_map( 'get_post_thumbnail_id', $posts ) );
+
+			if ( $image_ids ) {
+				_prime_post_caches( array_unique( $image_ids ), false, true );
+			}
+		}
+
+		// The args of a REST call name the layout and have "yes" for settings the widget doesn't have, so look at what the layout prints.
+		// Without a layout the settings are the widget's own.
+		$layout       = $options->layout ?? '';
+		$show_author  = 'yes' === ( $options->show_author ?? '' ) && ( ! $layout || in_array( $layout, [ 'classic', 'd' ], true ) );
+		$show_excerpt = 'classic' === $layout || ( 'yes' === ( $options->show_excerpt ?? '' ) && ( ! $layout || in_array( $layout, [ 'd', 'cb', 'sc' ], true ) ) );
+
+		// WordPress also loads the author of a post when it has to build the excerpt itself.
+		$build_excerpt = $show_excerpt && 'post_content' !== ( $options->excerpt_source ?? '' );
+		$author_ids    = [];
+
+		foreach ( $posts as $post ) {
+			if ( $show_author || ( $build_excerpt && '' === $post->post_excerpt && ! post_password_required( $post ) ) ) {
+				$author_ids[] = (int) $post->post_author;
+			}
+		}
+
+		if ( $author_ids ) {
+			cache_users( array_unique( $author_ids ) );
+		}
+	}
+
+	/**
+	 * Number of posts for the pagination: all that match, without the offset ones (PG-BUG-038).
+	 * Asks the database for the number, not for the ID of every post.
+	 *
+	 * @param object|array $options Same as in get_grid_posts().
+	 *
+	 * @return int
+	 * @since 1.8.0
+	 */
+	public function get_grid_posts_count( $options ) {
+
+		$args = $this->get_grid_posts_args( $options, 'ids' );
+
+		if ( null === $args ) {
+			return 0;
+		}
+
+		// What get_posts() does with its own keys. It can't be used here: it always turns the row count off.
+		$args = wp_parse_args(
+			$args,
+			[
+				'numberposts'      => 5,
+				'post_type'        => 'post',
+				'suppress_filters' => true,
+			]
+		);
+
+		if ( empty( $args['post_status'] ) ) {
+			$args['post_status'] = 'attachment' === $args['post_type'] ? 'inherit' : 'publish';
+		}
+
+		if ( ! empty( $args['category'] ) ) {
+			$args['cat'] = $args['category'];
+		}
+
+		if ( ! empty( $args['include'] ) ) {
+			$args['post__in']       = wp_parse_id_list( $args['include'] );
+			$args['posts_per_page'] = count( $args['post__in'] );
+		} elseif ( ! empty( $args['exclude'] ) ) {
+			$args['post__not_in'] = wp_parse_id_list( $args['exclude'] );
+		}
+
+		// The limit, the way WP_Query reads it: the last one that is set wins.
+		$limit = (int) get_option( 'posts_per_page' );
+
+		foreach ( [ 'numberposts', 'posts_per_page', 'showposts' ] as $limit_key ) {
+			if ( ! empty( $args[ $limit_key ] ) ) {
+				$limit = (int) $args[ $limit_key ];
+			}
+		}
+
+		$no_limit = -1 === $limit || ! empty( $args['nopaging'] );
+
+		$offset = absint( $args['offset'] ?? 0 );
+		$query  = new WP_Query(
+			array_merge(
+				$args,
+				[
+					'fields'                 => 'ids',
+					'posts_per_page'         => 1,
+					'posts_per_archive_page' => 0,
+					'showposts'              => 0,
+					'nopaging'               => false,
+					'paged'                  => 1,
+					'ignore_sticky_posts'    => true,
+					'no_found_rows'          => false,
+				]
+			)
+		);
+
+		$total = max( 0, $query->found_posts - $offset );
+
+		// A limit set by the filter below caps the total, as it did when the IDs were counted.
+		return $no_limit ? $total : min( abs( $limit ), $total );
+	}
+
+	/**
+	 * Build the get_posts() args of a widget.
+	 *
+	 * @param object|array $options
+	 * @param string       $output 'ids' = no limit, IDs only.
+	 *
+	 * @return array|null Null when there is nothing to show.
+	 * @since 1.8.0
+	 */
+	private function get_grid_posts_args( $options, $output = '' ) {
+
 		/*
 		|--------------------------------------------------------------------
 		| Merge options into defaults array.
@@ -1197,13 +1358,13 @@ class AnWP_Post_Grid_Elements {
 			$current_post = get_post( ! empty( $options->related_post_id ) ? $options->related_post_id : '' );
 
 			if ( ! $current_post ) {
-				return [];
+				return null;
 			}
 
 			// SECURITY: related_post_id is client-controlled on the public REST routes. An unpublished or non-public
 			// anchor would show its terms and author through the posts it "relates" to.
 			if ( ! empty( $options->related_post_id ) && ( 'publish' !== get_post_status( $current_post ) || ! is_post_type_viewable( $current_post->post_type ) ) ) {
-				return [];
+				return null;
 			}
 
 			// Hide current post
@@ -1230,7 +1391,7 @@ class AnWP_Post_Grid_Elements {
 
 					$args['category__in'] = $category_ids;
 				} else {
-					return [];
+					return null;
 				}
 			} elseif ( 'related_tag' === $options->related_posts ) {
 
@@ -1246,7 +1407,7 @@ class AnWP_Post_Grid_Elements {
 
 					$args['tag__in'] = $tags_ids;
 				} else {
-					return [];
+					return null;
 				}
 			} elseif ( 'related_author' === $options->related_posts ) {
 				$args['author'] = $current_post->post_author;
@@ -1388,24 +1549,8 @@ class AnWP_Post_Grid_Elements {
 			$args['fields'] = 'ids';
 		}
 
-		$args  = apply_filters( 'anwp-pg-el/public/get_grid_posts_args', $args, $options );
-		$posts = get_posts( $args );
-
-		if ( 'ids' === $output ) {
-			// The ids query runs with numberposts -1, and WP_Query drops "offset" without a limit, so skip the offset posts here (PG-BUG-038).
-			return empty( $args['offset'] ) ? $posts : array_slice( $posts, absint( $args['offset'] ) );
-		}
-
-		// SECURITY: the "Post Content" excerpt source trims raw post_content, which skips the password check
-		// get_the_excerpt() does. Blank it here so every layout, theme template copy and REST route is covered.
-		// get_post() hands out a fresh WP_Post per call, so the object cache and the page's own post are untouched.
-		foreach ( $posts as $post ) {
-			if ( $post instanceof WP_Post && post_password_required( $post ) ) {
-				$post->post_content = '';
-			}
-		}
-
-		return $posts;
+		// The filter may return whatever get_posts() takes: a string of args too, or nothing for the defaults.
+		return wp_parse_args( apply_filters( 'anwp-pg-el/public/get_grid_posts_args', $args, $options ) );
 	}
 
 	/**
@@ -1419,19 +1564,35 @@ class AnWP_Post_Grid_Elements {
 	 * @since 0.1.0
 	 */
 	public function get_post_image_uri( $size = 'full', $allow_placeholder = true, $pre_post_id = null ) {
+		return $this->get_post_image( $size, $allow_placeholder, $pre_post_id )['url'];
+	}
 
-		$media_url = '';
+	/**
+	 * Return the image of a post: its URL, width and height (0 when they aren't known).
+	 *
+	 * @param string   $size The image size you want to return.
+	 * @param bool     $allow_placeholder
+	 * @param int|null $pre_post_id
+	 *
+	 * @return array{url: string, width: int, height: int}
+	 * @since 1.8.0
+	 */
+	public function get_post_image( $size = 'full', $allow_placeholder = true, $pre_post_id = null ) {
+
+		$no_image = [
+			'url'    => '',
+			'width'  => 0,
+			'height' => 0,
+		];
 
 		$post_id = $pre_post_id ? : get_the_ID();
 
 		// If featured image is present, use that.
 		if ( has_post_thumbnail( $post_id ) ) {
+			$image = $this->get_attachment_image( get_post_thumbnail_id( $post_id ), $size );
 
-			$featured_image_id = get_post_thumbnail_id( $post_id );
-			$media_url         = wp_get_attachment_image_url( $featured_image_id, sanitize_key( $size ) );
-
-			if ( $media_url ) {
-				return $media_url;
+			if ( $image ) {
+				return $image;
 			}
 		}
 
@@ -1439,7 +1600,7 @@ class AnWP_Post_Grid_Elements {
 			$media_url = anwp_post_grid()->settings->get_cpt_media_url( $post_id, $size );
 
 			if ( $media_url ) {
-				return $media_url;
+				return array_merge( $no_image, [ 'url' => $media_url ] );
 			}
 		}
 
@@ -1463,7 +1624,11 @@ class AnWP_Post_Grid_Elements {
 				$video_id = $this->get_youtube_id( $video_data['url'] );
 
 				if ( $video_id ) {
-					return esc_url( sprintf( 'https://img.youtube.com/vi/%s/maxresdefault.jpg', $video_id ) );
+					return [
+						'url'    => esc_url( sprintf( 'https://img.youtube.com/vi/%s/maxresdefault.jpg', $video_id ) ),
+						'width'  => 1280,
+						'height' => 720,
+					];
 				}
 			}
 		}
@@ -1481,12 +1646,10 @@ class AnWP_Post_Grid_Elements {
 			if ( ! empty( $gallery_images ) && is_array( $gallery_images ) ) {
 
 				reset( $gallery_images );
-				$gallery_image_id = key( $gallery_images );
+				$image = $this->get_attachment_image( key( $gallery_images ), $size );
 
-				$media_url = wp_get_attachment_image_url( $gallery_image_id, sanitize_key( $size ) );
-
-				if ( $media_url ) {
-					return $media_url;
+				if ( $image ) {
+					return $image;
 				}
 			}
 		}
@@ -1497,30 +1660,125 @@ class AnWP_Post_Grid_Elements {
 
 			// If an image is present, then use it.
 			if ( is_array( $media ) && 0 < count( $media ) ) {
-				$media     = current( $media );
-				$media_url = wp_get_attachment_image_url( $media->ID, sanitize_key( $size ) );
-			}
-		}
+				$image = $this->get_attachment_image( current( $media )->ID, $size );
 
-		// Set up default image path.
-		if ( empty( $media_url ) && $allow_placeholder ) {
-
-			// Set default image
-			$media_url = AnWP_Post_Grid::url( 'public/img/empty_image.jpg' );
-
-			// Get default image from plugin options
-			$attachment_id = AnWP_Post_Grid_Settings::get_value( 'default_featured_image' );
-
-			if ( absint( $attachment_id ) ) {
-				$default_featured_image_url = wp_get_attachment_image_url( $attachment_id, 'full' );
-
-				if ( $default_featured_image_url ) {
-					$media_url = $default_featured_image_url;
+				if ( $image ) {
+					return $image;
 				}
 			}
 		}
 
-		return $media_url;
+		if ( ! $allow_placeholder ) {
+			return $no_image;
+		}
+
+		// Get default image from plugin options
+		$attachment_id = AnWP_Post_Grid_Settings::get_value( 'default_featured_image' );
+		$image         = absint( $attachment_id ) ? $this->get_attachment_image( $attachment_id, 'full' ) : [];
+
+		return $image ? : [
+			'url'    => AnWP_Post_Grid::url( 'public/img/empty_image.jpg' ),
+			'width'  => 500,
+			'height' => 300,
+		];
+	}
+
+	/**
+	 * An image of the media library as get_post_image() returns it, or an empty array.
+	 *
+	 * @param int    $attachment_id
+	 * @param string $size
+	 *
+	 * @return array
+	 * @since 1.8.0
+	 */
+	private function get_attachment_image( $attachment_id, $size ) {
+		$image = wp_get_attachment_image_src( $attachment_id, sanitize_key( $size ) );
+
+		if ( empty( $image[0] ) ) {
+			return [];
+		}
+
+		return [
+			'url'    => $image[0],
+			'width'  => absint( $image[1] ?? 0 ),
+			'height' => absint( $image[2] ?? 0 ),
+		];
+	}
+
+	/**
+	 * The src, width, height and loading attributes of a card image, escaped.
+	 *
+	 * @param string   $size The image size you want to return.
+	 * @param bool     $allow_placeholder
+	 * @param int|null $post_id
+	 * @param bool     $lazy False = no `loading="lazy"` where Elementor doesn't set it.
+	 *
+	 * @return string
+	 * @since 1.8.0
+	 */
+	public function get_post_image_attributes( $size = 'full', $allow_placeholder = true, $post_id = null, $lazy = true ) {
+		return $this->get_image_attributes( $this->get_post_image( $size, $allow_placeholder, $post_id ), $lazy );
+	}
+
+	/**
+	 * The src, width, height and loading attributes of an image from get_post_image(), escaped.
+	 *
+	 * Elementor loads the first images of a page at once and the rest lazy, but it skips an image without a size or
+	 * with a `loading` of its own. So `loading="lazy"` is printed only where Elementor will not see the image.
+	 *
+	 * @param array $image
+	 * @param bool  $lazy False = no `loading="lazy"` where Elementor doesn't set it.
+	 *
+	 * @return string
+	 * @since 1.8.0
+	 */
+	public function get_image_attributes( $image, $lazy = true ) {
+		$attributes = 'src="' . esc_url( $image['url'] ) . '"';
+		$has_size   = $image['width'] && $image['height'];
+
+		if ( $has_size ) {
+			$attributes .= sprintf( ' width="%d" height="%d"', $image['width'], $image['height'] );
+		}
+
+		if ( $lazy && ( ! $has_size || ! $this->is_image_loading_optimized() ) ) {
+			$attributes .= ' loading="lazy"';
+		}
+
+		return $attributes;
+	}
+
+	/**
+	 * Will Elementor's image loading option still go over the HTML that is being rendered now?
+	 *
+	 * It does for the page content, for everything between the header and the content of a classic theme, and for a
+	 * block theme's template. It doesn't for a REST answer, the editor, a popup or a footer template.
+	 *
+	 * @return bool
+	 * @since 1.8.0
+	 */
+	private function is_image_loading_optimized() {
+		$module = \Elementor\Plugin::$instance->modules_manager->get_modules( 'image-loading-optimization' );
+
+		// No module before Elementor 3.21, no filter with the option off.
+		if ( ! $module || ! has_filter( 'wp_content_img_tag', [ $module, 'loading_optimization_image' ] ) ) {
+			return false;
+		}
+
+		if ( doing_filter( 'the_content' ) ) {
+			$images_priority = has_filter( 'the_content', 'wp_filter_content_tags' );
+
+			if ( false !== $images_priority && $GLOBALS['wp_filter']['the_content']->current_priority() < $images_priority ) {
+				return true;
+			}
+		}
+
+		// A block theme renders its template before wp_head and filters the images of the whole result.
+		if ( ! empty( $GLOBALS['_wp_current_template_content'] ) && ! did_action( 'wp_head' ) ) {
+			return true;
+		}
+
+		return in_array( get_class( $module ) . '::handle_buffer_content', array_column( ob_get_status( true ), 'name' ), true );
 	}
 
 	/**
@@ -1639,7 +1897,8 @@ class AnWP_Post_Grid_Elements {
 		$time_string = '<time class="anwp-pg-published anwp-pg-updated" datetime="%1$s">%2$s</time>';
 
 		if ( get_the_time( 'U', $post_id ) !== get_the_modified_time( 'U', $post_id ) ) {
-			$time_string = '<time class="anwp-pg-published" datetime="%1$s">%2$s</time><time class="anwp-pg-updated" datetime="%3$s">%4$s</time>';
+			// The label is inside the second <time>, so it is hidden together with it.
+			$time_string = '<time class="anwp-pg-published" datetime="%1$s">%2$s</time><time class="anwp-pg-updated" datetime="%3$s"><span class="screen-reader-text"> %5$s </span>%4$s</time>';
 		}
 
 		$time_string = sprintf(
@@ -1647,11 +1906,40 @@ class AnWP_Post_Grid_Elements {
 			esc_attr( get_the_date( DATE_W3C, $post_id ) ),
 			esc_html( get_the_date( '', $post_id ) ),
 			esc_attr( get_the_modified_date( DATE_W3C, $post_id ) ),
-			esc_html( get_the_modified_date( '', $post_id ) )
+			esc_html( get_the_modified_date( '', $post_id ) ),
+			esc_html_x( 'Updated on', 'post date', 'anwp-post-grid' )
 		);
 
 		// Wrap the time string in a link, and preface it with 'Posted on'.
-		return '<span class="screen-reader-text">' . esc_html_x( 'Posted on', 'post date', 'anwp-post-grid' ) . '</span>' . $time_string;
+		return '<span class="screen-reader-text">' . esc_html_x( 'Posted on', 'post date', 'anwp-post-grid' ) . ' </span>' . $time_string;
+	}
+
+	/**
+	 * The number of comments with a hidden "comments" for screen readers, escaped.
+	 *
+	 * @param int $post_id
+	 *
+	 * @return string
+	 * @since 1.8.0
+	 */
+	public function get_post_comments( $post_id ) {
+		$comments = intval( get_comments_number( $post_id ) );
+
+		return $comments . '<span class="screen-reader-text"> ' . esc_html( _n( 'comment', 'comments', $comments, 'anwp-post-grid' ) ) . '</span>';
+	}
+
+	/**
+	 * The number of views (Post Views Counter) with a hidden "views" for screen readers, escaped.
+	 *
+	 * @param int $post_id
+	 *
+	 * @return string
+	 * @since 1.8.0
+	 */
+	public function get_post_views( $post_id ) {
+		$views = intval( pvc_get_post_views( $post_id ) );
+
+		return $views . '<span class="screen-reader-text"> ' . esc_html( _n( 'view', 'views', $views, 'anwp-post-grid' ) ) . '</span>';
 	}
 
 	/**

@@ -1,5 +1,18 @@
 == Changelog ==
 
+= 1.8.0 - 2027-01-01 =
+* important: if you use AnWP Post Grid Premium, update it to 1.4.0 too. Next to an older Premium, the CSS and scripts still load on every page
+* improved: speed - CSS, scripts and icons load only on pages with one of the plugin's widgets, and the stylesheet is 40 KB instead of 101 KB
+* improved: speed - the first images of a page start loading right away, the others when the visitor scrolls near them (this follows Elementor's "Optimized Image Loading" setting)
+* improved: speed - far fewer database queries on grids with many posts, and faster page counting for pagination
+* improved: accessibility - screen readers hear "3 comments", "55 views" and "Updated on" instead of bare numbers and dates
+* improved: with AnWP Multilingual, the category, tag and post pickers show the language of each item
+* fixed: Simple Slider and Flex Slider - the arrows lost their style on sites with a theme copy of the slider template from before 1.6.0
+* fixed: Simple Slider - on right-to-left sites the arrows were on top of each other
+* fixed: a negative Posts Limit like -5 hid the pagination
+* note: if your own code uses the plugin's CSS classes outside its widgets, the filter anwp-pg-el/assets/load_everywhere loads the files on every page again
+* note: the plugin templates pagination.php, teaser/classic.php and teaser/teaser--a.php to teaser--f.php changed. Update your theme copies (yourtheme/anwp-post-grid/)
+
 = 1.7.0 - 2026-12-30 =
 * added: AI agents like Angie and Claude Code can add Post Grid widgets to your Elementor pages and change their settings. Changes to a published page stay a draft until you publish them. Needs WordPress 6.9 or newer
 * added: new "AI Agent Tools" option in the plugin settings switches these tools off (they are on by default)

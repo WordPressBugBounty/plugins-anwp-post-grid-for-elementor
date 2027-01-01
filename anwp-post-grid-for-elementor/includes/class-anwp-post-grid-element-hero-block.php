@@ -37,6 +37,26 @@ class AnWP_Post_Grid_Element_Hero_Block extends Widget_Base {
 	}
 
 	/**
+	 * Get style dependencies.
+	 *
+	 * @return array
+	 * @since 1.8.0
+	 */
+	public function get_style_depends() {
+		return AnWP_Post_Grid_Assets::get_widget_styles( $this->get_name() );
+	}
+
+	/**
+	 * Get script dependencies.
+	 *
+	 * @return array
+	 * @since 1.8.0
+	 */
+	public function get_script_depends() {
+		return AnWP_Post_Grid_Assets::get_widget_scripts( $this->get_name() );
+	}
+
+	/**
 	 * Get widget title.
 	 *
 	 * @return string Widget title.

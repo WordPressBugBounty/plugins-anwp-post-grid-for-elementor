@@ -10,7 +10,7 @@
  * @package          AnWP_Post_Grid/Templates
  * @since            0.1.0
  *
- * @version          1.2.1
+ * @version          1.8.0
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -72,8 +72,8 @@ $open_link_in_new_tab = AnWP_Post_Grid::string_to_bool( AnWP_Post_Grid_Settings:
 				style="background-image: url(<?php echo esc_url( anwp_post_grid()->elements->get_post_image_uri( 'thumbnail', true, $wp_post->ID ) ); ?>)">
 			</div>
 		<?php else : ?>
-			<img loading="lazy" class="anwp-pg-post-teaser__thumbnail-img d-block anwp-object-cover m-0 w-100" alt="<?php echo esc_attr( get_the_title( $wp_post->ID ) ); ?>"
-				src="<?php echo esc_url( anwp_post_grid()->elements->get_post_image_uri( 'thumbnail', true, $wp_post->ID ) ); ?>"/>
+			<img class="anwp-pg-post-teaser__thumbnail-img d-block anwp-object-cover m-0 w-100" alt="<?php echo esc_attr( get_the_title( $wp_post->ID ) ); ?>"
+				<?php echo anwp_post_grid()->elements->get_post_image_attributes( 'thumbnail', true, $wp_post->ID ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>/>
 		<?php endif; ?>
 
 		<div class="anwp-pg-post-teaser__thumbnail-bg anwp-position-cover"></div>
@@ -124,7 +124,7 @@ $open_link_in_new_tab = AnWP_Post_Grid::string_to_bool( AnWP_Post_Grid_Settings:
 						<svg class="anwp-pg-icon anwp-pg-icon--s16 mr-1">
 							<use href="#icon-anwp-pg-comment-discussion"></use>
 						</svg>
-						<?php echo intval( get_comments_number( $wp_post->ID ) ); ?>
+						<?php echo anwp_post_grid()->elements->get_post_comments( $wp_post->ID ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 					</div>
 					<?php
 				endif;
@@ -135,7 +135,7 @@ $open_link_in_new_tab = AnWP_Post_Grid::string_to_bool( AnWP_Post_Grid_Settings:
 						<svg class="anwp-pg-icon anwp-pg-icon--s16 mr-1">
 							<use href="#icon-anwp-pg-eye"></use>
 						</svg>
-						<?php echo intval( pvc_get_post_views( $wp_post->ID ) ); ?>
+						<?php echo anwp_post_grid()->elements->get_post_views( $wp_post->ID ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
 					</div>
 					<?php
 				endif;
@@ -145,5 +145,5 @@ $open_link_in_new_tab = AnWP_Post_Grid::string_to_bool( AnWP_Post_Grid_Settings:
 
 	</div>
 
-	<a class="anwp-position-cover anwp-link-without-effects" href="<?php the_permalink( $wp_post ); ?>" aria-label="<?php echo esc_attr( get_the_title( $wp_post->ID ) ); ?>" <?php echo $open_link_in_new_tab ? 'target="_blank" rel="noopener"' : ''; ?>></a>
+	<a class="anwp-position-cover anwp-link-without-effects" href="<?php the_permalink( $wp_post ); ?>" <?php echo $open_link_in_new_tab ? 'target="_blank" rel="noopener"' : ''; ?>><span class="screen-reader-text"><?php echo esc_html( get_the_title( $wp_post->ID ) ); ?></span></a>
 </div>

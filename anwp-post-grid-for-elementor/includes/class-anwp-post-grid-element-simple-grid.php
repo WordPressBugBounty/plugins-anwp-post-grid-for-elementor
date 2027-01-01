@@ -39,6 +39,26 @@ class AnWP_Post_Grid_Element_Simple_Grid extends Widget_Base {
 	}
 
 	/**
+	 * Get style dependencies.
+	 *
+	 * @return array
+	 * @since 1.8.0
+	 */
+	public function get_style_depends() {
+		return AnWP_Post_Grid_Assets::get_widget_styles( $this->get_name() );
+	}
+
+	/**
+	 * Get script dependencies.
+	 *
+	 * @return array
+	 * @since 1.8.0
+	 */
+	public function get_script_depends() {
+		return AnWP_Post_Grid_Assets::get_widget_scripts( $this->get_name() );
+	}
+
+	/**
 	 * Get widget title.
 	 *
 	 * @return string Widget title.
@@ -700,7 +720,7 @@ class AnWP_Post_Grid_Element_Simple_Grid extends Widget_Base {
 
 		// Pagination
 		if ( 'yes' === $data->show_pagination && ! $show_load_more ) {
-			$data->total_posts = count( anwp_post_grid()->elements->get_grid_posts( $data, 'ids' ) );
+			$data->total_posts = anwp_post_grid()->elements->get_grid_posts_count( $data );
 		}
 
 		// Icon

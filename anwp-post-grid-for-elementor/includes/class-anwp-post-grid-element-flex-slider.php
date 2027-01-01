@@ -34,7 +34,7 @@ class AnWP_Post_Grid_Element_Flex_Slider extends Widget_Base {
 	 * Retrieve the list of style dependencies the widget requires.
 	 */
 	public function get_style_depends() {
-		return [ 'e-swiper' ];
+		return array_merge( AnWP_Post_Grid_Assets::get_widget_styles( $this->get_name() ), [ 'e-swiper' ] );
 	}
 
 	/**
@@ -44,6 +44,16 @@ class AnWP_Post_Grid_Element_Flex_Slider extends Widget_Base {
 	 */
 	public function has_widget_inner_wrapper(): bool {
 		return ! \Elementor\Plugin::$instance->experiments->is_feature_active( 'e_optimized_markup' );
+	}
+
+	/**
+	 * Get script dependencies.
+	 *
+	 * @return array
+	 * @since 1.8.0
+	 */
+	public function get_script_depends() {
+		return AnWP_Post_Grid_Assets::get_widget_scripts( $this->get_name() );
 	}
 
 	/**
